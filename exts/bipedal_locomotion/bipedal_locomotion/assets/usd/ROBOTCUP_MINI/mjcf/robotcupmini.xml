@@ -1,0 +1,227 @@
+<mujoco model="robotcupmini">
+  <compiler angle="radian" meshdir="../urdf/meshes/"/>
+
+  <asset>
+    <mesh name="part_075_solid_075" file="part_075_solid_075.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_007_solid_007" file="part_007_solid_007.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_034_solid_034" file="part_034_solid_034.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_027_solid_027" file="part_027_solid_027.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_044_solid_044" file="part_044_solid_044.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_025_solid_025" file="part_025_solid_025.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_056_solid_056" file="part_056_solid_056.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_058_solid_058" file="part_058_solid_058.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_074_solid_074" file="part_074_solid_074.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_048_solid_048" file="part_048_solid_048.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_047_solid_047" file="part_047_solid_047.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_049_solid_049" file="part_049_solid_049.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_055_solid_055" file="part_055_solid_055.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_065_solid_065" file="part_065_solid_065.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_050_solid_050" file="part_050_solid_050.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_051_solid_051" file="part_051_solid_051.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_052_solid_052" file="part_052_solid_052.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_053_solid_053" file="part_053_solid_053.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_057_solid_057" file="part_057_solid_057.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_059_solid_059" file="part_059_solid_059.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_060_solid_060" file="part_060_solid_060.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_061_solid_061" file="part_061_solid_061.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_062_solid_062" file="part_062_solid_062.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_063_solid_063" file="part_063_solid_063.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_064_solid_064" file="part_064_solid_064.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_066_solid_066" file="part_066_solid_066.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_068_solid_068" file="part_068_solid_068.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_070_solid_070" file="part_070_solid_070.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_071_solid_071" file="part_071_solid_071.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_073_solid_073" file="part_073_solid_073.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_054_solid_054" file="part_054_solid_054.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_067_solid_067" file="part_067_solid_067.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_072_solid_072" file="part_072_solid_072.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_069_solid_069" file="part_069_solid_069.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_021_solid_021" file="part_021_solid_021.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_030_solid_030" file="part_030_solid_030.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_036_solid_036" file="part_036_solid_036.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_006_solid_006" file="part_006_solid_006.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_008_solid_008" file="part_008_solid_008.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_009_solid_009" file="part_009_solid_009.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_014_solid_014" file="part_014_solid_014.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_024_solid_024" file="part_024_solid_024.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_004_solid_004" file="part_004_solid_004.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_010_solid_010" file="part_010_solid_010.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_011_solid_011" file="part_011_solid_011.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_012_solid_012" file="part_012_solid_012.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_013_solid_013" file="part_013_solid_013.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_015_solid_015" file="part_015_solid_015.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_016_solid_016" file="part_016_solid_016.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_018_solid_018" file="part_018_solid_018.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_020_solid_020" file="part_020_solid_020.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_022_solid_022" file="part_022_solid_022.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_023_solid_023" file="part_023_solid_023.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_026_solid_026" file="part_026_solid_026.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_028_solid_028" file="part_028_solid_028.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_029_solid_029" file="part_029_solid_029.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_031_solid_031" file="part_031_solid_031.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_033_solid_033" file="part_033_solid_033.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_040_solid_040" file="part_040_solid_040.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_046_solid_046" file="part_046_solid_046.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_032_solid_032" file="part_032_solid_032.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_042_solid_042" file="part_042_solid_042.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_037_solid_037" file="part_037_solid_037.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_001_solid_001" file="part_001_solid_001.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_002_solid_002" file="part_002_solid_002.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_003_solid_003" file="part_003_solid_003.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_005_solid_005" file="part_005_solid_005.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_017_solid_017" file="part_017_solid_017.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_019_solid_019" file="part_019_solid_019.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_035_solid_035" file="part_035_solid_035.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_038_solid_038" file="part_038_solid_038.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_039_solid_039" file="part_039_solid_039.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_041_solid_041" file="part_041_solid_041.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_043_solid_043" file="part_043_solid_043.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="part_045_solid_045" file="part_045_solid_045.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+
+  <worldbody>
+    <body name="pelvis" pos="0 0 0" quat="1 0 0 0">
+      <freejoint name="pelvis_freejoint"/>
+      <inertial pos="-1.9417075e-06 -2.600527e-06 -0.0071492452" mass="3.7005116" fullinertia="0.0010293801 0.00093913954 0.00073917931 -1.9577136e-07 3.189111e-08 7.1117084e-08"/>
+    <geom pos="0.465281 0.0834653 -0.23237" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_075_solid_075"/>
+    <geom pos="0.465281 0.0834653 -0.23237" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_007_solid_007"/>
+    <geom pos="0.465281 0.0834653 -0.23237" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_034_solid_034"/>
+    <geom pos="0.465281 0.0834653 -0.23237" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_027_solid_027"/>
+    <geom pos="0.465281 0.0834653 -0.23237" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_044_solid_044"/>
+    <geom pos="0.465281 0.0834653 -0.23237" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_025_solid_025"/>
+    <geom name="collision_1" size="0.0715 0.061 0.0505" pos="5.44646e-10 6.30052e-09 3.0887e-11" quat="0.707107 0.000538148 0.707107 -0.000538148" type="box"/>
+    <body name="left_hip_pitch_link" pos="7.61042e-05 0.0499999 -0.034">
+      <inertial pos="0.0191437 0.0486626 -0.02999" quat="0.917101 0.395012 0.0114515 -0.0525275" mass="1.891116" diaginertia="0.000322331 0.000269059 0.000213336"/>
+      <joint name="left_hip_pitch_joint" pos="0 0 0" axis="0.00152211 0.999999 0" range="-2.51327 2.87979" actuatorfrcrange="-60 60"/>
+      <geom pos="0.465205 0.0334654 -0.19837" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_056_solid_056"/>
+      <geom pos="0.465205 0.0334654 -0.19837" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_058_solid_058"/>
+      <geom pos="0.465205 0.0334654 -0.19837" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_074_solid_074"/>
+      <geom size="0.05 0.0421 0.0364996" pos="0.0095812 0.0530855 -0.023" quat="0.707107 0.000538135 0.707107 -0.000538135" type="box"/>
+      <body name="left_hip_roll_link" pos="0.0447847 0.0556319 -0.0325">
+        <inertial pos="-0.00805444 1.226e-05 -0.0358733" quat="0.961688 0.000208597 0.274145 -0.000731861" mass="0.1904737" diaginertia="0.000100153 8.84874e-05 4.76738e-05"/>
+        <joint name="left_hip_roll_joint" pos="0 0 0" axis="0.999999 -0.00152211 0" range="-0.523599 2.96706" actuatorfrcrange="-60 60"/>
+        <geom pos="0.42042 -0.0221665 -0.16587" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_048_solid_048"/>
+        <body name="left_hip_yaw_link" pos="-0.0285 4.33801e-05 -0.0667">
+          <inertial pos="-5.5365e-05 0.0022567 -0.0617665" quat="0.709737 0.0207025 -0.021793 0.703825" mass="2.0613637" diaginertia="0.000836777 0.00078387 0.000378891"/>
+          <joint name="left_hip_yaw_joint" pos="0 0 0" axis="0 0 1" range="-1.57 1.57" actuatorfrcrange="-60 60"/>
+          <geom pos="0.44892 -0.0222099 -0.0991702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_047_solid_047"/>
+          <geom pos="0.44892 -0.0222099 -0.0991702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_049_solid_049"/>
+          <geom pos="0.44892 -0.0222099 -0.0991702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_055_solid_055"/>
+          <geom pos="0.44892 -0.0222099 -0.0991702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_065_solid_065"/>
+          <geom size="0.0718 0.0409 0.03315" pos="9.91015e-07 0.00065 -0.0636" quat="0.50038 -0.499619 0.50038 0.499619" type="box"/>
+          <body name="left_knee_link" pos="4.45978e-05 0.0293 -0.0945">
+            <inertial pos="0.00702925 -0.0115792 -0.123775" quat="0.955534 -0.0296891 -0.0408136 -0.290529" mass="2.7418033" diaginertia="0.00394419 0.00393189 0.000560393"/>
+            <joint name="left_knee_joint" pos="0 0 0" axis="0.00152211 0.999999 0" range="-1.57 1.57" actuatorfrcrange="-60 60"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_050_solid_050"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_051_solid_051"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_052_solid_052"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_053_solid_053"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_057_solid_057"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_059_solid_059"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_060_solid_060"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_061_solid_061"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_062_solid_062"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_063_solid_063"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_064_solid_064"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_066_solid_066"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_068_solid_068"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_070_solid_070"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_071_solid_071"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_073_solid_073"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_054_solid_054"/>
+            <geom pos="0.448875 -0.0515099 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_067_solid_067"/>
+            <geom size="0.0688785 0.050291 0.0399841" pos="0.0102673 -0.0155893 -0.112576" quat="0.50038 -0.499619 0.50038 0.499619" type="box"/>
+            <geom name="collision_2" size="0.0539565 0.0189984 0.0305678" pos="0.0116812 -0.0124345 -0.242469" quat="0.50038 -0.499619 0.50038 0.499619" type="box"/>
+            <body name="left_ankle_pitch_link" pos="0.0105106 0.00698401 -0.31">
+              <inertial pos="-3.42484e-05 -0.0225 -1.87291e-09" quat="0.5 0.5 -0.5 0.5" mass="0.0360565" diaginertia="2.71017e-06 1.61134e-06 1.61134e-06"/>
+              <joint name="left_ankle_pitch_joint" pos="0 0 0" axis="0.00152211 0.999999 0" range="-0.872665 0.523599" actuatorfrcrange="-36 36"/>
+              <geom pos="0.438365 -0.0584939 0.30533" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_072_solid_072"/>
+              <body name="left_ankle_roll_link" pos="0.00996574 -0.0225152 0">
+                <inertial pos="0.0494155 -7.52162e-05 -0.0234833" quat="0.000532546 0.714405 -0.000543713 0.699732" mass="0.3967452" diaginertia="0.000552631 0.000495548 6.78482e-05"/>
+                <joint name="left_ankle_roll_joint" pos="0 0 0" axis="0.999999 -0.00152211 0" range="-0.261799 0.261799" actuatorfrcrange="-36 36"/>
+                <geom pos="0.428399 -0.0359787 0.30533" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_069_solid_069"/>
+                <geom pos="0.428399 -0.0359787 0.30533" quat="1 0 0 0" type="mesh" mesh="part_069_solid_069"/>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="right_hip_pitch_link" pos="-7.99118e-05 -0.0524999 -0.034">
+      <inertial pos="0.0189992 -0.0462206 -0.02999" quat="0.394994 0.91718 0.0511319 -0.0120527" mass="1.891116" diaginertia="0.000322331 0.000269059 0.000213336"/>
+      <joint name="right_hip_pitch_joint" pos="0 0 0" axis="0.00152211 0.999999 0" range="-2.51327 2.87979" actuatorfrcrange="-60 60"/>
+      <geom pos="0.465361 0.135965 -0.19837" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_021_solid_021"/>
+      <geom pos="0.465361 0.135965 -0.19837" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_030_solid_030"/>
+      <geom pos="0.465361 0.135965 -0.19837" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_036_solid_036"/>
+      <geom size="0.05 0.0421 0.0364996" pos="0.00942336 -0.0506144 -0.023" quat="0.707107 0.000538135 0.707107 -0.000538135" type="box"/>
+      <body name="right_hip_roll_link" pos="0.045919 -0.05327 -0.0325">
+        <inertial pos="-0.00935444 1.42323e-05 -0.0358733" quat="0.961688 0.000208654 0.274145 -0.000732" mass="0.1904737" diaginertia="0.000100153 8.84874e-05 4.76738e-05"/>
+        <joint name="right_hip_roll_joint" pos="0 0 0" axis="0.999999 -0.00152211 0" range="-2.96706 0.523599" actuatorfrcrange="-60 60"/>
+        <geom pos="0.419442 0.189235 -0.16587" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_006_solid_006"/>
+        <body name="right_hip_yaw_link" pos="-0.0298 4.53588e-05 -0.05">
+          <inertial pos="-0.000518269 -0.00244914 -0.078562" quat="0.812423 -0.0257153 0.0140287 0.582332" mass="1.9951382" diaginertia="0.000751596 0.000716652 0.000319891"/>
+          <joint name="right_hip_yaw_joint" pos="0 0 0" axis="0 0 1" range="-1.57 1.57" actuatorfrcrange="-60 60"/>
+          <geom pos="0.449242 0.18919 -0.11587" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_008_solid_008"/>
+          <geom pos="0.449242 0.18919 -0.11587" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_009_solid_009"/>
+          <geom pos="0.449242 0.18919 -0.11587" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_014_solid_014"/>
+          <geom pos="0.449242 0.18919 -0.11587" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_024_solid_024"/>
+          <geom size="0.0718 0.0409 0.03315" pos="-9.86121e-07 -0.000650006 -0.0803" quat="0.50038 -0.499619 0.50038 0.499619" type="box"/>
+          <body name="right_knee_link" pos="-4.45978e-05 -0.0293 -0.1112">
+            <inertial pos="0.00941007 0.0127038 -0.123102" quat="0.528388 -6.02067e-05 -0.0427853 0.847924" mass="2.9639211" diaginertia="0.0051452 0.00475894 0.00107933"/>
+            <joint name="right_knee_joint" pos="0 0 0" axis="0.00152211 0.999999 0" range="-1.57 1.57" actuatorfrcrange="-60 60"/>
+            <geom pos="0.449286 0.21849 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_004_solid_004"/>
+            <geom pos="0.449286 0.21849 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_010_solid_010"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_011_solid_011"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_012_solid_012"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_013_solid_013"/>
+            <geom pos="0.449286 0.21849 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_015_solid_015"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_016_solid_016"/>
+            <geom pos="0.449286 0.21849 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_018_solid_018"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_020_solid_020"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_022_solid_022"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_023_solid_023"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_026_solid_026"/>
+            <geom pos="0.449286 0.21849 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_028_solid_028"/>
+            <geom pos="0.449286 0.21849 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_029_solid_029"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_031_solid_031"/>
+            <geom pos="0.449286 0.21849 -0.0046702" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_033_solid_033"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_040_solid_040"/>
+            <geom pos="0.449286 0.21849 -0.0046702" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_046_solid_046"/>
+            <geom size="0.0667351 0.050291 0.0399841" pos="0.0103147 0.015558 -0.118818" quat="0.50038 -0.499619 0.50038 0.499619" type="box"/>
+            <geom size="0.0604398 0.0189984 0.0305678" pos="0.010312 0.0137649 -0.249573" quat="0.50038 -0.499619 0.50038 0.499619" type="box"/>
+            <body name="right_ankle_pitch_link" pos="0.0105007 0.000484017 -0.31">
+              <inertial pos="2.28325e-05 0.015 -2.64507e-09" quat="0.5 0.5 -0.5 0.5" mass="0.0360565" diaginertia="2.71017e-06 1.61134e-06 1.61134e-06"/>
+              <joint name="right_ankle_pitch_joint" pos="0 0 0" axis="0.00152211 0.999999 0" range="-0.872665 0.523599" actuatorfrcrange="-36 36"/>
+              <geom pos="0.438786 0.218006 0.30533" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_032_solid_032"/>
+              <body name="right_ankle_roll_link" pos="0.0200228 0.0149695 0">
+                <inertial pos="0.0394155 -5.9991e-05 -0.0234833" quat="0.000532534 0.714405 -0.000543691 0.699732" mass="0.3967452" diaginertia="0.000552631 0.000495548 6.78481e-05"/>
+                <joint name="right_ankle_roll_joint" pos="0 0 0" axis="0.999999 -0.00152211 0" range="-0.261799 0.261799" actuatorfrcrange="-36 36"/>
+                <geom pos="0.418763 0.203036 0.30533" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_042_solid_042"/>
+                <geom pos="0.418763 0.203036 0.30533" quat="1 0 0 0" type="mesh" mesh="part_042_solid_042"/>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <body name="torso_link" pos="-1.195e-09 6.33e-09 0.01545">
+      <inertial pos="0.00116623 0.00113023 0.164115" quat="0.999985 0.000618313 0.0054157 -0.00101601" mass="14.16503" diaginertia="0.0514786 0.0389331 0.0246947"/>
+      <joint name="waist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.61799 2.61799" actuatorfrcrange="-60 60"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_037_solid_037"/>
+      <geom pos="0.465281 0.0834653 -0.24782" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_001_solid_001"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_002_solid_002"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_003_solid_003"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_005_solid_005"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_017_solid_017"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_019_solid_019"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_035_solid_035"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_038_solid_038"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_039_solid_039"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_041_solid_041"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_043_solid_043"/>
+      <geom pos="0.465281 0.0834653 -0.24782" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" mesh="part_045_solid_045"/>
+      <geom size="0.124821 0.15 0.0657024" pos="-0.00019445 -0.000223754 0.20605" quat="0.5 -0.5 -0.5 0.5" type="box"/>
+    </body>
+    </body>
+  </worldbody>
+</mujoco>

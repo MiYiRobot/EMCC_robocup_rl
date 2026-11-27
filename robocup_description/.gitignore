@@ -1,0 +1,15 @@
+# 环境注入目录，不要上传
+.agents/
+.aws/
+.codex/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
+
+# 系统文件
+.DS_Store

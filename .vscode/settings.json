@@ -1,0 +1,38 @@
+{
+    "python.analysis.autoSearchPaths": false,
+    "python.analysis.useLibraryCodeForTypes": true,
+    "python.analysis.indexing": true,
+    "python.analysis.diagnosticMode": "workspace",
+    "python.analysis.typeCheckingMode": "basic",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/exts/bipedal_locomotion",
+        "${workspaceFolder}/rsl_rl",
+        "/home/old6/CA2025_RL/0RL_main/isaaclab/IsaacLab/source/isaaclab",
+        "/home/old6/CA2025_RL/0RL_main/isaaclab/IsaacLab/source/isaaclab_assets",
+        "/home/old6/CA2025_RL/0RL_main/isaaclab/IsaacLab/source/isaaclab_rl",
+        "/home/old6/CA2025_RL/0RL_main/isaaclab/IsaacLab/source/isaaclab_tasks",
+        "/home/old6/miniconda3/envs/isaaclab_ca/lib/python3.11/site-packages",
+        "/home/old6/miniconda3/envs/isaaclab_atec/lib/python3.11/site-packages"
+    ],
+    "python.analysis.exclude": [
+        "${workspaceFolder}/logs",
+        "${workspaceFolder}/doc",
+        "${workspaceFolder}/**/__pycache__"
+    ],
+    "python.autoComplete.extraPaths": [
+        "${workspaceFolder}/exts/bipedal_locomotion",
+        "${workspaceFolder}/rsl_rl",
+        "/home/old6/CA2025_RL/0RL_main/isaaclab/IsaacLab/source",
+        "/home/old6/miniconda3/envs/isaaclab_ca/lib/python3.11/site-packages"
+    ],
+    "python.envFile": "${workspaceFolder}/.vscode/.env",
+    "python.terminal.activateEnvironment": true,
+    "python.testing.pytestEnabled": false,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.egg-info": true
+    },
+    "python.terminal.useEnvFile": true,
+    "python-envs.defaultEnvManager": "ms-python.python:conda",
+    "python-envs.defaultPackageManager": "ms-python.python:conda"
+}

@@ -1,0 +1,2497 @@
+{
+  "date_local": "2026-10-23",
+  "timezone": "Asia/Shanghai",
+  "environment": {
+    "python": "3.10.12",
+    "mujoco": "3.6.0",
+    "numpy": "1.26.4",
+    "trimesh": "4.11.5"
+  },
+  "method": "Source files unchanged by this check. Original-path loading tested first; compiler meshdir then resolved in memory for independent diagnostics. Link masses were supplied by the user on 2026-10-23; COM and inertias retain the previous CAD geometry values and require separate verification.",
+  "expected_total_mass_kg": 32.6565507,
+  "models": {
+    "robotcup": {
+      "check_urdf": {
+        "returncode": 0,
+        "stdout": "robot name is: robotcup\n---------- Successfully Parsed XML ---------------\nroot Link: pelvis has 3 child(ren)\n    child(1):  left_hip_pitch_link\n        child(1):  left_hip_roll_link\n            child(1):  left_hip_yaw_link\n                child(1):  left_knee_link\n                    child(1):  left_ankle_pitch_link\n                        child(1):  left_ankle_roll_link\n    child(2):  right_hip_pitch_link\n        child(1):  right_hip_roll_link\n            child(1):  right_hip_yaw_link\n                child(1):  right_knee_link\n                    child(1):  right_ankle_pitch_link\n                        child(1):  right_ankle_roll_link\n    child(3):  torso_link\n",
+        "stderr": ""
+      },
+      "source_sha256": {
+        "robotcup/urdf/robotcup.urdf": "61e3b42a56fd1d0156908a1ea98020824c4100ef663c5381e34fdc7a304bfbbb",
+        "robotcup/mjcf/robotcup.xml": "fe2a2f97a441dc108215c5f8d41278e291409f158c38140e01b06e33d82ae0da"
+      },
+      "links": 14,
+      "joints": 13,
+      "joint_types": [
+        "revolute"
+      ],
+      "visual_count": 75,
+      "collision_count": 75,
+      "mesh_files": 75,
+      "mesh_sha256": {
+        "part_001_solid_001.stl": "b9f7775d29615e61a80c09e3809265e7081acbd953ce3c18fd1da8629c8b3e2e",
+        "part_002_solid_002.stl": "5ccae2d72410a8fae12a58d0126eb26e9831a2bbdd6609a9b44efede873f6ce8",
+        "part_003_solid_003.stl": "a29c92afe1faf8ce259f45f64790cca1f558696458965bfee08a916be8e5342c",
+        "part_004_solid_004.stl": "d7d9c802b9d52485fe7f1723f74af871d990cfe0fd4b40442593948f4b55a7fc",
+        "part_005_solid_005.stl": "5c8b2aeb77366f56b1f65f9e75a7271b638bc1a0f832c2528f6f1d075a966505",
+        "part_006_solid_006.stl": "b72a463dbb8d78cafb7b5d6b913baae632769dbbc7215f5c598deb118fb81e89",
+        "part_007_solid_007.stl": "5071834a5e436f8dec59a2f6dbefdcb2392caadf40e4080a6859c5571c8af5b1",
+        "part_008_solid_008.stl": "e1df58b08f12821469e1dc1b328621f76e98c1d2b2001db659ed2b4428bcf815",
+        "part_009_solid_009.stl": "c37d7f31edff2de5371240583b5ed523359c8e06d964b016336edebfe6acdd30",
+        "part_010_solid_010.stl": "00d49b2a64ccbe8ec1cf96db13afab1312d3f9d822c50ad1913317a76ba6520e",
+        "part_011_solid_011.stl": "06f3791fc3152ecf12c2215849cfcd3046a81646c7ed74d25b5ab2c2b596efed",
+        "part_012_solid_012.stl": "a037bec7703955c4df10de04945c409a2ef9c4d903b0cf5d9bb98a82243d668e",
+        "part_013_solid_013.stl": "aed85b31c4d498ac90a5d49db9b7d1815ad1b9477ad4c5cbb059e344b8849363",
+        "part_014_solid_014.stl": "fd78d2f59b3087cd6bca3a0b6eed206d75d9d6a8b37ca7940c823e44ec42739a",
+        "part_015_solid_015.stl": "ee93c9bffa02fceed766c1f05b7f73d8db549e63297c096fef9d70636d8702da",
+        "part_016_solid_016.stl": "f2eca832630ce06c356d38a142c3281989133cf82bf6a87f73946f802f4bdd46",
+        "part_017_solid_017.stl": "57fb4b7bc1c77764d0f281db1c8421ee6c015078684d050df4f733b2ade3ef24",
+        "part_018_solid_018.stl": "8e35517d30134ffe3a78ca08b4b5fcd7db95a40b4bcad53cca3ffb8aaa93538d",
+        "part_019_solid_019.stl": "12bcad7ac7110c01fb2251eb3030cb653b07d1d07a82eda3892c22676f709cab",
+        "part_020_solid_020.stl": "040eee9327a53541f3fbf5d691e15010c714adea9ea647c33815e6472fb1bc47",
+        "part_021_solid_021.stl": "241f6a47a9a75e728ba85ab612d97ec609e4fba06266993a5b06c0a2710f1124",
+        "part_022_solid_022.stl": "8776879cc8bf4edf641a380761a9cee0284f893f9e777a12bf5621d180d2e0ef",
+        "part_023_solid_023.stl": "cd3aebdb2da146904fa5498c2c5c4d1518afdcbfeaa8f2dc7e3cc6bebe1fd3ad",
+        "part_024_solid_024.stl": "dc9504d11122459dba766ec73ae016340e06660fec13f950c38adf8d7192ba2e",
+        "part_025_solid_025.stl": "3426b34bb73a6decf0427491e11efc87d6ed10d55e405b3d27545adcb8581f95",
+        "part_026_solid_026.stl": "6552b1f59a148f55c62f0923a6ceb88d629cabaea8c4b69a52801b53fde0361e",
+        "part_027_solid_027.stl": "3e0b94619dc2801b373e31a1267d163e0cd0336e27e55c12b309dbdc296a24ec",
+        "part_028_solid_028.stl": "85baca7a88b7c1eab2d395ff08bd8fc7b19f41d8fc7e4f14d1b77cb1a4854a67",
+        "part_029_solid_029.stl": "6c6d1a90b2d3cf30c9f4f6ce01283aebcf39b7c984434b752b2dd2d44224e14b",
+        "part_030_solid_030.stl": "021feaa4765fa256b62ca1e335a9a97777a9d1de851e3fe1a5785bf8a1c315dc",
+        "part_031_solid_031.stl": "75aaa6c3e030dff3410fe02ef98cf6aef744a8ec123b7f320e3b711aa22f9aa0",
+        "part_032_solid_032.stl": "a5846895641905ceb7eb390bbb2457cc1777b7519f11dc0903ed66b221b14026",
+        "part_033_solid_033.stl": "63695443a94b2f74d2e8e828f11ab2203fc03915207f0eca113b534e29d8844e",
+        "part_034_solid_034.stl": "0fc6cf96098fba3bca66fc77edb7ff1e74c9a7acc4d3c9ec66b368262b3f072e",
+        "part_035_solid_035.stl": "6e904bf4be042a456a222b55ef3f95c474dc00b4d8bcc4d71f37a8e1efb1ae22",
+        "part_036_solid_036.stl": "a61c00a848b2468032e08f5f3a74e4dffcf59a8915df9812226d9b46485f7a5d",
+        "part_037_solid_037.stl": "b52edd9e9eb33fb21062a2226663b9485db6e1522da0a9db89afd4f8332f0050",
+        "part_038_solid_038.stl": "273eb4295b0e1a5484c23765037d47795dfef61e878476f018cb3bd509eaa346",
+        "part_039_solid_039.stl": "a5695806c86dc834fdb97d8849011c09e85487ddae94e55ec3596e044314d181",
+        "part_040_solid_040.stl": "effaac06327691ed5570848ea754201e32232ced6f2062ae4da0bb3a2695569f",
+        "part_041_solid_041.stl": "bce377cc8b6195bb8d1db132c96b15e02931ee2de66c5465087975718cf6cc46",
+        "part_042_solid_042.stl": "96374500e7b19dbc43a53b390cc4223cf3cb35eb7be3f1af8f57ddf538e67dbd",
+        "part_043_solid_043.stl": "bac8a387cd6d356da613932440477c6e3ed43039e5d7ffc75ef35b49cfc86e91",
+        "part_044_solid_044.stl": "4746352b634c21905afb7b6c1e9ca8274d3234b9c84bf92174473ac8b35f1b65",
+        "part_045_solid_045.stl": "54b5d4905d05c88deed18a859c70758709e668f2abbc8ebf8880d61fb8171105",
+        "part_046_solid_046.stl": "2d77b88868ab29148ac7701a9f334a7692f7858dd109415903b3bde68cab32af",
+        "part_047_solid_047.stl": "a83f9aef9a71aec19fd0406e6baecd5fdb1bb56eabf611db319f7490d2b5be26",
+        "part_048_solid_048.stl": "b7b9a8d6bb46b1a23789dfcfa5dd1e8db84c6551a41c23d695458c3e9cc5a2e3",
+        "part_049_solid_049.stl": "33b336c8cde92f55d18fcb78063faec3db2187787233651e89910c1373431ccc",
+        "part_050_solid_050.stl": "3d44a73096e72e87b3ec2885f37cf3a1e15631037ced33803446e8bcf0beea74",
+        "part_051_solid_051.stl": "351aca4fa3e4c1e0a07224c3c1ec34ca7f65539d96617196a7025acb5375be60",
+        "part_052_solid_052.stl": "afa9d1b38583a95396f2212c5c42b4aae1add12c5e7f6df02529f4e2775c4b2b",
+        "part_053_solid_053.stl": "5a13fcd200529aabee354ef06233125540ba211903cd5869f927e0087a2597f5",
+        "part_054_solid_054.stl": "6f159ebb60f3f2afb296ef1a64a9e778ccd165e5f9f1535b41d4127fca2b1b62",
+        "part_055_solid_055.stl": "99b249cd31ba1f548c540ed27caefba3cf8cc6643e01a1edc9f9c6f9abe4f461",
+        "part_056_solid_056.stl": "dfc9af87c9394498247d20a37b6fe2bf5f71f4554cc5c3f96f5b666698cc8695",
+        "part_057_solid_057.stl": "3a5bd1272df510ee57132bf7d742fb2409c1058cf6f1f52b72ecc1552f41a7fb",
+        "part_058_solid_058.stl": "8b95b2aa84663daf50382e9de551b6234df79c5ba6477023c54fb6e07c6433f7",
+        "part_059_solid_059.stl": "4795c5eb3bfcc108a01c89e6d0dc83f3fa9fd52340eef5e6cb479734e1a53cbd",
+        "part_060_solid_060.stl": "077a99759e93d264c3263d90b1699c8c44c24a918e33673c5371ef96491dca13",
+        "part_061_solid_061.stl": "1d574ceb98739f9da9b7072a872bf8b08bc29e90d417c95aef1b8b7e5e645a8f",
+        "part_062_solid_062.stl": "5c701df6ba0ff055c708e13d91ff8cbc29736bfa5a98f8c8d17fce1f3fdf52b0",
+        "part_063_solid_063.stl": "8b73426032e1a970d599d0b95e8243aec7f531e2f0f94af749ea11b58b1b8dee",
+        "part_064_solid_064.stl": "f047921ff9c5d7a3496fb3942fd2a18eaca9cbecf85ae8176fe75350d0402cd1",
+        "part_065_solid_065.stl": "6e60a91d9b4f3ff29acd9fd0762e48d27e5ef1e0f10b5fd63cd70b38e935347e",
+        "part_066_solid_066.stl": "2005a374fb420526d319068844f4d2781eb60463afbadc2984762d4f09c50a6d",
+        "part_067_solid_067.stl": "435343b47e053597f9535dc2817e900a3be7eb4f648928526b08420d3a92f9b1",
+        "part_068_solid_068.stl": "4f9f5632328edd998c0928faa154f66452039a045b5024c8a7395d52ab2cabab",
+        "part_069_solid_069.stl": "dcd6f4ff6d0be733f8be9fdc48f5c6442310f5d788ad75d6b7dd1cec495d2deb",
+        "part_070_solid_070.stl": "ba7329887a6501b63f6c52e624b47c2dde3cd7daba645cf3e1a4017af16f0f29",
+        "part_071_solid_071.stl": "d236d54a698e57003a0120c3ca537de1f372a8589e5cc3d8a89b50e91bd4022c",
+        "part_072_solid_072.stl": "0de47ae662ad36c96353372a82e3329f96a233d3aa74319a30b761016f258569",
+        "part_073_solid_073.stl": "d88fbe8c14944281653743e7f53881838a9b8f1b771028f169bc2019b66a9545",
+        "part_074_solid_074.stl": "4cd857980d6a45430ce227663f3506c60555b0d678ba1d428c70cdaf7de3f5db",
+        "part_075_solid_075.stl": "f8291efbdf1a3a826ca3a23f1904da8ab3c2e38f24596c8b4679027f4fd8d776"
+      },
+      "missing_mesh_references": [],
+      "mass_kg": 32.656550700000004,
+      "mesh_checks": [
+        {
+          "file": "part_001_solid_001.stl",
+          "vertices": 110574,
+          "faces": 36858,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_002_solid_002.stl",
+          "vertices": 456,
+          "faces": 152,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_003_solid_003.stl",
+          "vertices": 84,
+          "faces": 28,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_004_solid_004.stl",
+          "vertices": 1434,
+          "faces": 478,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_005_solid_005.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_006_solid_006.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_007_solid_007.stl",
+          "vertices": 33546,
+          "faces": 11182,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_008_solid_008.stl",
+          "vertices": 2172,
+          "faces": 724,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_009_solid_009.stl",
+          "vertices": 33552,
+          "faces": 11184,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_010_solid_010.stl",
+          "vertices": 4620,
+          "faces": 1540,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_011_solid_011.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_012_solid_012.stl",
+          "vertices": 45681,
+          "faces": 15227,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_013_solid_013.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_014_solid_014.stl",
+          "vertices": 45681,
+          "faces": 15227,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_015_solid_015.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_016_solid_016.stl",
+          "vertices": 45678,
+          "faces": 15226,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_017_solid_017.stl",
+          "vertices": 45678,
+          "faces": 15226,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_018_solid_018.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_019_solid_019.stl",
+          "vertices": 45705,
+          "faces": 15235,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_020_solid_020.stl",
+          "vertices": 1440,
+          "faces": 480,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_021_solid_021.stl",
+          "vertices": 2106,
+          "faces": 702,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_022_solid_022.stl",
+          "vertices": 2886,
+          "faces": 962,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_023_solid_023.stl",
+          "vertices": 1440,
+          "faces": 480,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_024_solid_024.stl",
+          "vertices": 5694,
+          "faces": 1898,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_025_solid_025.stl",
+          "vertices": 6804,
+          "faces": 2268,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_026_solid_026.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_027_solid_027.stl",
+          "vertices": 6312,
+          "faces": 2104,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_028_solid_028.stl",
+          "vertices": 1434,
+          "faces": 478,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_029_solid_029.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_030_solid_030.stl",
+          "vertices": 7734,
+          "faces": 2578,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_031_solid_031.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_032_solid_032.stl",
+          "vertices": 600,
+          "faces": 200,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_033_solid_033.stl",
+          "vertices": 25839,
+          "faces": 8613,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_034_solid_034.stl",
+          "vertices": 33549,
+          "faces": 11183,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_035_solid_035.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_036_solid_036.stl",
+          "vertices": 33552,
+          "faces": 11184,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_037_solid_037.stl",
+          "vertices": 96,
+          "faces": 32,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_038_solid_038.stl",
+          "vertices": 3972,
+          "faces": 1324,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_039_solid_039.stl",
+          "vertices": 3444,
+          "faces": 1148,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_040_solid_040.stl",
+          "vertices": 2916,
+          "faces": 972,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_041_solid_041.stl",
+          "vertices": 3444,
+          "faces": 1148,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_042_solid_042.stl",
+          "vertices": 2628,
+          "faces": 876,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_043_solid_043.stl",
+          "vertices": 96,
+          "faces": 32,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_044_solid_044.stl",
+          "vertices": 6792,
+          "faces": 2264,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_045_solid_045.stl",
+          "vertices": 60,
+          "faces": 20,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_046_solid_046.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_047_solid_047.stl",
+          "vertices": 2172,
+          "faces": 724,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_048_solid_048.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_049_solid_049.stl",
+          "vertices": 33537,
+          "faces": 11179,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_050_solid_050.stl",
+          "vertices": 4620,
+          "faces": 1540,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_051_solid_051.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_052_solid_052.stl",
+          "vertices": 45930,
+          "faces": 15310,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_053_solid_053.stl",
+          "vertices": 1476,
+          "faces": 492,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_054_solid_054.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_055_solid_055.stl",
+          "vertices": 45936,
+          "faces": 15312,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_056_solid_056.stl",
+          "vertices": 2106,
+          "faces": 702,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_057_solid_057.stl",
+          "vertices": 2886,
+          "faces": 962,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_058_solid_058.stl",
+          "vertices": 7734,
+          "faces": 2578,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_059_solid_059.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_060_solid_060.stl",
+          "vertices": 1476,
+          "faces": 492,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_061_solid_061.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_062_solid_062.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_063_solid_063.stl",
+          "vertices": 45930,
+          "faces": 15310,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_064_solid_064.stl",
+          "vertices": 1476,
+          "faces": 492,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_065_solid_065.stl",
+          "vertices": 5694,
+          "faces": 1898,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_066_solid_066.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_067_solid_067.stl",
+          "vertices": 1482,
+          "faces": 494,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_068_solid_068.stl",
+          "vertices": 2916,
+          "faces": 972,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_069_solid_069.stl",
+          "vertices": 2628,
+          "faces": 876,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_070_solid_070.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_071_solid_071.stl",
+          "vertices": 25779,
+          "faces": 8593,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_072_solid_072.stl",
+          "vertices": 600,
+          "faces": 200,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_073_solid_073.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_074_solid_074.stl",
+          "vertices": 33549,
+          "faces": 11183,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_075_solid_075.stl",
+          "vertices": 33546,
+          "faces": 11182,
+          "finite": true,
+          "nonzero_extent": true
+        }
+      ],
+      "inertia_checks": [
+        {
+          "link": "pelvis",
+          "principal": [
+            0.0007391792711868376,
+            0.0009391391406304335,
+            0.0010293805281827288
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_hip_pitch_link",
+          "principal": [
+            0.0002133358235629389,
+            0.00026905875649855664,
+            0.0003223311399385045
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_hip_roll_link",
+          "principal": [
+            4.76737727659694e-05,
+            8.848738177245735e-05,
+            0.00010015252646157323
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_hip_yaw_link",
+          "principal": [
+            0.00037889116228701517,
+            0.000783869807104842,
+            0.0008367770106081421
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_knee_link",
+          "principal": [
+            0.000560487061667126,
+            0.003932546639045827,
+            0.003944848859287048
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_ankle_pitch_link",
+          "principal": [
+            1.611338743794466e-06,
+            1.6113392562055309e-06,
+            2.7101675000000036e-06
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_ankle_roll_link",
+          "principal": [
+            6.784817716252627e-05,
+            0.0004955479904606407,
+            0.0005526306713768326
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_hip_pitch_link",
+          "principal": [
+            0.00021333573169742595,
+            0.0002690586499549885,
+            0.0003223310583475856
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_hip_roll_link",
+          "principal": [
+            4.767377300732323e-05,
+            8.848739077749732e-05,
+            0.0001001525272151795
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_hip_yaw_link",
+          "principal": [
+            0.000316424087105383,
+            0.0007088845340305624,
+            0.0007434494288640549
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_knee_link",
+          "principal": [
+            0.0011079040055739816,
+            0.004884941906081493,
+            0.005281428788344525
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_ankle_pitch_link",
+          "principal": [
+            1.6113380850438773e-06,
+            1.6113390149561194e-06,
+            2.7101667000000024e-06
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_ankle_roll_link",
+          "principal": [
+            6.784814218947904e-05,
+            0.0004955479003971439,
+            0.000552630551413377
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "torso_link",
+          "principal": [
+            0.02469467092124205,
+            0.038933069703374235,
+            0.051478641375383695
+          ],
+          "positive": true,
+          "triangle": true
+        }
+      ],
+      "limits_ordered": true,
+      "zero_in_limits": true,
+      "documented_default_in_limits": true,
+      "axis_norm_max_error": 1.5899010996633933e-09,
+      "original_loads": {
+        ".urdf": {
+          "ok": true,
+          "nq": 13,
+          "nv": 13
+        },
+        ".xml": {
+          "ok": true,
+          "nq": 20,
+          "nv": 19
+        }
+      },
+      "relocated_urdf_load": {
+        "ok": true,
+        "nq": 13,
+        "nv": 13,
+        "nbody": 14,
+        "ngeom": 150,
+        "nmesh": 75
+      },
+      "relocated_mjcf_load": {
+        "ok": true,
+        "nq": 20,
+        "nv": 19,
+        "nu": 13,
+        "nbody": 15,
+        "ngeom": 150,
+        "nmesh": 75,
+        "mass_kg": 32.656550700000004
+      },
+      "joint_checks": [
+        {
+          "name": "left_hip_pitch_joint",
+          "mjcf_joint_id": 1,
+          "urdf_order": 0,
+          "qpos_adr": 7,
+          "qvel_adr": 6,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 4.099999999951365e-06,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_hip_roll_joint",
+          "mjcf_joint_id": 2,
+          "urdf_order": 1,
+          "qpos_adr": 8,
+          "qvel_adr": 7,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 2.9999999995311555e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_hip_yaw_joint",
+          "mjcf_joint_id": 3,
+          "urdf_order": 2,
+          "qpos_adr": 9,
+          "qvel_adr": 8,
+          "csv_matches": true,
+          "axis_max_error": 0.0,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_knee_joint",
+          "mjcf_joint_id": 4,
+          "urdf_order": 3,
+          "qpos_adr": 10,
+          "qvel_adr": 9,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_ankle_pitch_joint",
+          "mjcf_joint_id": 5,
+          "urdf_order": 4,
+          "qpos_adr": 11,
+          "qvel_adr": 10,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.699999999717818e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_ankle_roll_joint",
+          "mjcf_joint_id": 6,
+          "urdf_order": 5,
+          "qpos_adr": 12,
+          "qvel_adr": 11,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.900000000167658e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_hip_pitch_joint",
+          "mjcf_joint_id": 7,
+          "urdf_order": 6,
+          "qpos_adr": 13,
+          "qvel_adr": 12,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 4.099999999951365e-06,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_hip_roll_joint",
+          "mjcf_joint_id": 8,
+          "urdf_order": 7,
+          "qpos_adr": 14,
+          "qvel_adr": 13,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 2.9999999995311555e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_hip_yaw_joint",
+          "mjcf_joint_id": 9,
+          "urdf_order": 8,
+          "qpos_adr": 15,
+          "qvel_adr": 14,
+          "csv_matches": true,
+          "axis_max_error": 0.0,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_knee_joint",
+          "mjcf_joint_id": 10,
+          "urdf_order": 9,
+          "qpos_adr": 16,
+          "qvel_adr": 15,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_ankle_pitch_joint",
+          "mjcf_joint_id": 11,
+          "urdf_order": 10,
+          "qpos_adr": 17,
+          "qvel_adr": 16,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.699999999717818e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_ankle_roll_joint",
+          "mjcf_joint_id": 12,
+          "urdf_order": 11,
+          "qpos_adr": 18,
+          "qvel_adr": 17,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.900000000167658e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "waist_yaw_joint",
+          "mjcf_joint_id": 13,
+          "urdf_order": 12,
+          "qpos_adr": 19,
+          "qvel_adr": 18,
+          "csv_matches": true,
+          "axis_max_error": 0.0,
+          "limit_max_error_rad": 3.9000000002786805e-06,
+          "effort_max_error": 0.0
+        }
+      ],
+      "mjcf_inertia_reconstruction": [
+        {
+          "link": "pelvis",
+          "absolute_max_error": 1.129824106484384e-11,
+          "relative_frobenius_error": 1.1950231652400484e-08
+        },
+        {
+          "link": "left_hip_pitch_link",
+          "absolute_max_error": 2.1929667153378074e-10,
+          "relative_frobenius_error": 7.066492600861757e-07
+        },
+        {
+          "link": "left_hip_roll_link",
+          "absolute_max_error": 3.0496856514466205e-10,
+          "relative_frobenius_error": 3.381692462225858e-06
+        },
+        {
+          "link": "left_hip_yaw_link",
+          "absolute_max_error": 1.9256875835680504e-10,
+          "relative_frobenius_error": 2.1080513421380485e-07
+        },
+        {
+          "link": "left_knee_link",
+          "absolute_max_error": 2.634504091443557e-09,
+          "relative_frobenius_error": 6.354104787734356e-07
+        },
+        {
+          "link": "left_ankle_pitch_link",
+          "absolute_max_error": 2.499999999751372e-12,
+          "relative_frobenius_error": 8.179646866470977e-07
+        },
+        {
+          "link": "left_ankle_roll_link",
+          "absolute_max_error": 3.1784462496860233e-10,
+          "relative_frobenius_error": 6.576786621607348e-07
+        },
+        {
+          "link": "right_hip_pitch_link",
+          "absolute_max_error": 3.331274673701399e-10,
+          "relative_frobenius_error": 9.495659731974731e-07
+        },
+        {
+          "link": "right_hip_roll_link",
+          "absolute_max_error": 3.0997241996484973e-10,
+          "relative_frobenius_error": 3.3659453700707915e-06
+        },
+        {
+          "link": "right_hip_yaw_link",
+          "absolute_max_error": 3.872395491289274e-10,
+          "relative_frobenius_error": 5.96296914889222e-07
+        },
+        {
+          "link": "right_knee_link",
+          "absolute_max_error": 3.929367616006818e-09,
+          "relative_frobenius_error": 6.349969413302656e-07
+        },
+        {
+          "link": "right_ankle_pitch_link",
+          "absolute_max_error": 3.300000000112268e-12,
+          "relative_frobenius_error": 1.1130714553672842e-06
+        },
+        {
+          "link": "right_ankle_roll_link",
+          "absolute_max_error": 4.378017787708133e-10,
+          "relative_frobenius_error": 7.855356903332126e-07
+        },
+        {
+          "link": "torso_link",
+          "absolute_max_error": 4.058060388417717e-08,
+          "relative_frobenius_error": 1.1311951871398937e-06
+        }
+      ],
+      "fk_pose_comparison": [
+        {
+          "pose": "zero",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 0,
+          "max_penetration_m": 0.0,
+          "joint_frame_positions_m": {
+            "pelvis": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "left_hip_pitch_link": [
+              7.6104185e-05,
+              0.049999948,
+              -0.034
+            ],
+            "left_hip_roll_link": [
+              0.044860834185000004,
+              0.105631845,
+              -0.0665
+            ],
+            "left_hip_yaw_link": [
+              0.016360867185000003,
+              0.105675225076,
+              -0.13319999999999999
+            ],
+            "left_knee_link": [
+              0.016405464938000002,
+              0.134975191076,
+              -0.22769999999999999
+            ],
+            "left_ankle_pitch_link": [
+              0.026916107938000002,
+              0.141959200876,
+              -0.5377
+            ],
+            "left_ankle_roll_link": [
+              0.036881848938000006,
+              0.119444005876,
+              -0.5377
+            ],
+            "right_hip_pitch_link": [
+              -7.9911829e-05,
+              -0.052499933,
+              -0.034
+            ],
+            "right_hip_roll_link": [
+              0.045839059171,
+              -0.105769888,
+              -0.0665
+            ],
+            "right_hip_yaw_link": [
+              0.016039094171,
+              -0.105724529201,
+              -0.1165
+            ],
+            "right_knee_link": [
+              0.015994496419,
+              -0.13502449520100002,
+              -0.2277
+            ],
+            "right_ankle_pitch_link": [
+              0.026495245419,
+              -0.13454047791100002,
+              -0.5377000000000001
+            ],
+            "right_ankle_roll_link": [
+              0.046518053419,
+              -0.11957093791100001,
+              -0.5377000000000001
+            ],
+            "torso_link": [
+              -1.195e-09,
+              6.3300001e-09,
+              0.01545
+            ]
+          },
+          "contact_details": []
+        },
+        {
+          "pose": "documented_default",
+          "position_max_error_m": 1.0464601114465455e-07,
+          "rotation_matrix_max_error": 5.3147048827834054e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0,
+          "contact_details": []
+        },
+        {
+          "pose": "left_hip_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0640353995464147e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "left_hip_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0694966092600344e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "left_hip_yaw_joint_positive_0.1rad",
+          "position_max_error_m": 1.0963355384641105e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "left_knee_joint_positive_0.1rad",
+          "position_max_error_m": 1.067182129367572e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "left_ankle_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693301483871709e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "left_ankle_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "right_hip_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "right_hip_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "right_hip_yaw_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "right_knee_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "right_ankle_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "right_ankle_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        },
+        {
+          "pose": "waist_yaw_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 0,
+          "max_penetration_m": 0.0
+        }
+      ],
+      "drop_diagnostic": {
+        "steps": 2000,
+        "timestep_s": 0.002,
+        "initial_pose": "model qpos0 (all hinges zero)",
+        "ground_z_m": -0.55,
+        "finite_qpos_qvel_all_steps": true,
+        "final_max_abs_qvel": 0.006653342146733252,
+        "warning_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "note": "Unactuated drop; finite values alone do not establish standing stability or mechanical correctness."
+      }
+    },
+    "robotcupmini": {
+      "check_urdf": {
+        "returncode": 0,
+        "stdout": "robot name is: robotcupmini\n---------- Successfully Parsed XML ---------------\nroot Link: pelvis has 3 child(ren)\n    child(1):  left_hip_pitch_link\n        child(1):  left_hip_roll_link\n            child(1):  left_hip_yaw_link\n                child(1):  left_knee_link\n                    child(1):  left_ankle_pitch_link\n                        child(1):  left_ankle_roll_link\n    child(2):  right_hip_pitch_link\n        child(1):  right_hip_roll_link\n            child(1):  right_hip_yaw_link\n                child(1):  right_knee_link\n                    child(1):  right_ankle_pitch_link\n                        child(1):  right_ankle_roll_link\n    child(3):  torso_link\n",
+        "stderr": ""
+      },
+      "source_sha256": {
+        "robotcupmini/urdf/robotcupmini.urdf": "51ff6001d6840e9d3213a30a50d408b9b3b12ee7b12486eb526fb6a88c7123be",
+        "robotcupmini/mjcf/robotcupmini.xml": "6cb8c2ec1f0819855f2f861855257caf985c061d2075a8add3aca9748cc356cd"
+      },
+      "links": 14,
+      "joints": 13,
+      "joint_types": [
+        "revolute"
+      ],
+      "visual_count": 75,
+      "collision_count": 12,
+      "mesh_files": 75,
+      "mesh_sha256": {
+        "part_001_solid_001.stl": "b9f7775d29615e61a80c09e3809265e7081acbd953ce3c18fd1da8629c8b3e2e",
+        "part_002_solid_002.stl": "5ccae2d72410a8fae12a58d0126eb26e9831a2bbdd6609a9b44efede873f6ce8",
+        "part_003_solid_003.stl": "a29c92afe1faf8ce259f45f64790cca1f558696458965bfee08a916be8e5342c",
+        "part_004_solid_004.stl": "d7d9c802b9d52485fe7f1723f74af871d990cfe0fd4b40442593948f4b55a7fc",
+        "part_005_solid_005.stl": "5c8b2aeb77366f56b1f65f9e75a7271b638bc1a0f832c2528f6f1d075a966505",
+        "part_006_solid_006.stl": "b72a463dbb8d78cafb7b5d6b913baae632769dbbc7215f5c598deb118fb81e89",
+        "part_007_solid_007.stl": "5071834a5e436f8dec59a2f6dbefdcb2392caadf40e4080a6859c5571c8af5b1",
+        "part_008_solid_008.stl": "e1df58b08f12821469e1dc1b328621f76e98c1d2b2001db659ed2b4428bcf815",
+        "part_009_solid_009.stl": "c37d7f31edff2de5371240583b5ed523359c8e06d964b016336edebfe6acdd30",
+        "part_010_solid_010.stl": "00d49b2a64ccbe8ec1cf96db13afab1312d3f9d822c50ad1913317a76ba6520e",
+        "part_011_solid_011.stl": "06f3791fc3152ecf12c2215849cfcd3046a81646c7ed74d25b5ab2c2b596efed",
+        "part_012_solid_012.stl": "a037bec7703955c4df10de04945c409a2ef9c4d903b0cf5d9bb98a82243d668e",
+        "part_013_solid_013.stl": "aed85b31c4d498ac90a5d49db9b7d1815ad1b9477ad4c5cbb059e344b8849363",
+        "part_014_solid_014.stl": "fd78d2f59b3087cd6bca3a0b6eed206d75d9d6a8b37ca7940c823e44ec42739a",
+        "part_015_solid_015.stl": "ee93c9bffa02fceed766c1f05b7f73d8db549e63297c096fef9d70636d8702da",
+        "part_016_solid_016.stl": "f2eca832630ce06c356d38a142c3281989133cf82bf6a87f73946f802f4bdd46",
+        "part_017_solid_017.stl": "57fb4b7bc1c77764d0f281db1c8421ee6c015078684d050df4f733b2ade3ef24",
+        "part_018_solid_018.stl": "8e35517d30134ffe3a78ca08b4b5fcd7db95a40b4bcad53cca3ffb8aaa93538d",
+        "part_019_solid_019.stl": "12bcad7ac7110c01fb2251eb3030cb653b07d1d07a82eda3892c22676f709cab",
+        "part_020_solid_020.stl": "040eee9327a53541f3fbf5d691e15010c714adea9ea647c33815e6472fb1bc47",
+        "part_021_solid_021.stl": "241f6a47a9a75e728ba85ab612d97ec609e4fba06266993a5b06c0a2710f1124",
+        "part_022_solid_022.stl": "8776879cc8bf4edf641a380761a9cee0284f893f9e777a12bf5621d180d2e0ef",
+        "part_023_solid_023.stl": "cd3aebdb2da146904fa5498c2c5c4d1518afdcbfeaa8f2dc7e3cc6bebe1fd3ad",
+        "part_024_solid_024.stl": "dc9504d11122459dba766ec73ae016340e06660fec13f950c38adf8d7192ba2e",
+        "part_025_solid_025.stl": "3426b34bb73a6decf0427491e11efc87d6ed10d55e405b3d27545adcb8581f95",
+        "part_026_solid_026.stl": "6552b1f59a148f55c62f0923a6ceb88d629cabaea8c4b69a52801b53fde0361e",
+        "part_027_solid_027.stl": "3e0b94619dc2801b373e31a1267d163e0cd0336e27e55c12b309dbdc296a24ec",
+        "part_028_solid_028.stl": "85baca7a88b7c1eab2d395ff08bd8fc7b19f41d8fc7e4f14d1b77cb1a4854a67",
+        "part_029_solid_029.stl": "6c6d1a90b2d3cf30c9f4f6ce01283aebcf39b7c984434b752b2dd2d44224e14b",
+        "part_030_solid_030.stl": "021feaa4765fa256b62ca1e335a9a97777a9d1de851e3fe1a5785bf8a1c315dc",
+        "part_031_solid_031.stl": "75aaa6c3e030dff3410fe02ef98cf6aef744a8ec123b7f320e3b711aa22f9aa0",
+        "part_032_solid_032.stl": "a5846895641905ceb7eb390bbb2457cc1777b7519f11dc0903ed66b221b14026",
+        "part_033_solid_033.stl": "63695443a94b2f74d2e8e828f11ab2203fc03915207f0eca113b534e29d8844e",
+        "part_034_solid_034.stl": "0fc6cf96098fba3bca66fc77edb7ff1e74c9a7acc4d3c9ec66b368262b3f072e",
+        "part_035_solid_035.stl": "6e904bf4be042a456a222b55ef3f95c474dc00b4d8bcc4d71f37a8e1efb1ae22",
+        "part_036_solid_036.stl": "a61c00a848b2468032e08f5f3a74e4dffcf59a8915df9812226d9b46485f7a5d",
+        "part_037_solid_037.stl": "b52edd9e9eb33fb21062a2226663b9485db6e1522da0a9db89afd4f8332f0050",
+        "part_038_solid_038.stl": "273eb4295b0e1a5484c23765037d47795dfef61e878476f018cb3bd509eaa346",
+        "part_039_solid_039.stl": "a5695806c86dc834fdb97d8849011c09e85487ddae94e55ec3596e044314d181",
+        "part_040_solid_040.stl": "effaac06327691ed5570848ea754201e32232ced6f2062ae4da0bb3a2695569f",
+        "part_041_solid_041.stl": "bce377cc8b6195bb8d1db132c96b15e02931ee2de66c5465087975718cf6cc46",
+        "part_042_solid_042.stl": "96374500e7b19dbc43a53b390cc4223cf3cb35eb7be3f1af8f57ddf538e67dbd",
+        "part_043_solid_043.stl": "bac8a387cd6d356da613932440477c6e3ed43039e5d7ffc75ef35b49cfc86e91",
+        "part_044_solid_044.stl": "4746352b634c21905afb7b6c1e9ca8274d3234b9c84bf92174473ac8b35f1b65",
+        "part_045_solid_045.stl": "54b5d4905d05c88deed18a859c70758709e668f2abbc8ebf8880d61fb8171105",
+        "part_046_solid_046.stl": "2d77b88868ab29148ac7701a9f334a7692f7858dd109415903b3bde68cab32af",
+        "part_047_solid_047.stl": "a83f9aef9a71aec19fd0406e6baecd5fdb1bb56eabf611db319f7490d2b5be26",
+        "part_048_solid_048.stl": "b7b9a8d6bb46b1a23789dfcfa5dd1e8db84c6551a41c23d695458c3e9cc5a2e3",
+        "part_049_solid_049.stl": "33b336c8cde92f55d18fcb78063faec3db2187787233651e89910c1373431ccc",
+        "part_050_solid_050.stl": "3d44a73096e72e87b3ec2885f37cf3a1e15631037ced33803446e8bcf0beea74",
+        "part_051_solid_051.stl": "351aca4fa3e4c1e0a07224c3c1ec34ca7f65539d96617196a7025acb5375be60",
+        "part_052_solid_052.stl": "afa9d1b38583a95396f2212c5c42b4aae1add12c5e7f6df02529f4e2775c4b2b",
+        "part_053_solid_053.stl": "5a13fcd200529aabee354ef06233125540ba211903cd5869f927e0087a2597f5",
+        "part_054_solid_054.stl": "6f159ebb60f3f2afb296ef1a64a9e778ccd165e5f9f1535b41d4127fca2b1b62",
+        "part_055_solid_055.stl": "99b249cd31ba1f548c540ed27caefba3cf8cc6643e01a1edc9f9c6f9abe4f461",
+        "part_056_solid_056.stl": "dfc9af87c9394498247d20a37b6fe2bf5f71f4554cc5c3f96f5b666698cc8695",
+        "part_057_solid_057.stl": "3a5bd1272df510ee57132bf7d742fb2409c1058cf6f1f52b72ecc1552f41a7fb",
+        "part_058_solid_058.stl": "8b95b2aa84663daf50382e9de551b6234df79c5ba6477023c54fb6e07c6433f7",
+        "part_059_solid_059.stl": "4795c5eb3bfcc108a01c89e6d0dc83f3fa9fd52340eef5e6cb479734e1a53cbd",
+        "part_060_solid_060.stl": "077a99759e93d264c3263d90b1699c8c44c24a918e33673c5371ef96491dca13",
+        "part_061_solid_061.stl": "1d574ceb98739f9da9b7072a872bf8b08bc29e90d417c95aef1b8b7e5e645a8f",
+        "part_062_solid_062.stl": "5c701df6ba0ff055c708e13d91ff8cbc29736bfa5a98f8c8d17fce1f3fdf52b0",
+        "part_063_solid_063.stl": "8b73426032e1a970d599d0b95e8243aec7f531e2f0f94af749ea11b58b1b8dee",
+        "part_064_solid_064.stl": "f047921ff9c5d7a3496fb3942fd2a18eaca9cbecf85ae8176fe75350d0402cd1",
+        "part_065_solid_065.stl": "6e60a91d9b4f3ff29acd9fd0762e48d27e5ef1e0f10b5fd63cd70b38e935347e",
+        "part_066_solid_066.stl": "2005a374fb420526d319068844f4d2781eb60463afbadc2984762d4f09c50a6d",
+        "part_067_solid_067.stl": "435343b47e053597f9535dc2817e900a3be7eb4f648928526b08420d3a92f9b1",
+        "part_068_solid_068.stl": "4f9f5632328edd998c0928faa154f66452039a045b5024c8a7395d52ab2cabab",
+        "part_069_solid_069.stl": "dcd6f4ff6d0be733f8be9fdc48f5c6442310f5d788ad75d6b7dd1cec495d2deb",
+        "part_070_solid_070.stl": "ba7329887a6501b63f6c52e624b47c2dde3cd7daba645cf3e1a4017af16f0f29",
+        "part_071_solid_071.stl": "d236d54a698e57003a0120c3ca537de1f372a8589e5cc3d8a89b50e91bd4022c",
+        "part_072_solid_072.stl": "0de47ae662ad36c96353372a82e3329f96a233d3aa74319a30b761016f258569",
+        "part_073_solid_073.stl": "d88fbe8c14944281653743e7f53881838a9b8f1b771028f169bc2019b66a9545",
+        "part_074_solid_074.stl": "4cd857980d6a45430ce227663f3506c60555b0d678ba1d428c70cdaf7de3f5db",
+        "part_075_solid_075.stl": "f8291efbdf1a3a826ca3a23f1904da8ab3c2e38f24596c8b4679027f4fd8d776"
+      },
+      "missing_mesh_references": [],
+      "mass_kg": 32.656550700000004,
+      "mesh_checks": [
+        {
+          "file": "part_001_solid_001.stl",
+          "vertices": 110574,
+          "faces": 36858,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_002_solid_002.stl",
+          "vertices": 456,
+          "faces": 152,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_003_solid_003.stl",
+          "vertices": 84,
+          "faces": 28,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_004_solid_004.stl",
+          "vertices": 1434,
+          "faces": 478,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_005_solid_005.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_006_solid_006.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_007_solid_007.stl",
+          "vertices": 33546,
+          "faces": 11182,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_008_solid_008.stl",
+          "vertices": 2172,
+          "faces": 724,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_009_solid_009.stl",
+          "vertices": 33552,
+          "faces": 11184,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_010_solid_010.stl",
+          "vertices": 4620,
+          "faces": 1540,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_011_solid_011.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_012_solid_012.stl",
+          "vertices": 45681,
+          "faces": 15227,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_013_solid_013.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_014_solid_014.stl",
+          "vertices": 45681,
+          "faces": 15227,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_015_solid_015.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_016_solid_016.stl",
+          "vertices": 45678,
+          "faces": 15226,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_017_solid_017.stl",
+          "vertices": 45678,
+          "faces": 15226,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_018_solid_018.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_019_solid_019.stl",
+          "vertices": 45705,
+          "faces": 15235,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_020_solid_020.stl",
+          "vertices": 1440,
+          "faces": 480,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_021_solid_021.stl",
+          "vertices": 2106,
+          "faces": 702,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_022_solid_022.stl",
+          "vertices": 2886,
+          "faces": 962,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_023_solid_023.stl",
+          "vertices": 1440,
+          "faces": 480,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_024_solid_024.stl",
+          "vertices": 5694,
+          "faces": 1898,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_025_solid_025.stl",
+          "vertices": 6804,
+          "faces": 2268,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_026_solid_026.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_027_solid_027.stl",
+          "vertices": 6312,
+          "faces": 2104,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_028_solid_028.stl",
+          "vertices": 1434,
+          "faces": 478,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_029_solid_029.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_030_solid_030.stl",
+          "vertices": 7734,
+          "faces": 2578,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_031_solid_031.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_032_solid_032.stl",
+          "vertices": 600,
+          "faces": 200,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_033_solid_033.stl",
+          "vertices": 25839,
+          "faces": 8613,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_034_solid_034.stl",
+          "vertices": 33549,
+          "faces": 11183,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_035_solid_035.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_036_solid_036.stl",
+          "vertices": 33552,
+          "faces": 11184,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_037_solid_037.stl",
+          "vertices": 96,
+          "faces": 32,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_038_solid_038.stl",
+          "vertices": 3972,
+          "faces": 1324,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_039_solid_039.stl",
+          "vertices": 3444,
+          "faces": 1148,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_040_solid_040.stl",
+          "vertices": 2916,
+          "faces": 972,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_041_solid_041.stl",
+          "vertices": 3444,
+          "faces": 1148,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_042_solid_042.stl",
+          "vertices": 2628,
+          "faces": 876,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_043_solid_043.stl",
+          "vertices": 96,
+          "faces": 32,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_044_solid_044.stl",
+          "vertices": 6792,
+          "faces": 2264,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_045_solid_045.stl",
+          "vertices": 60,
+          "faces": 20,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_046_solid_046.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_047_solid_047.stl",
+          "vertices": 2172,
+          "faces": 724,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_048_solid_048.stl",
+          "vertices": 7260,
+          "faces": 2420,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_049_solid_049.stl",
+          "vertices": 33537,
+          "faces": 11179,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_050_solid_050.stl",
+          "vertices": 4620,
+          "faces": 1540,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_051_solid_051.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_052_solid_052.stl",
+          "vertices": 45930,
+          "faces": 15310,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_053_solid_053.stl",
+          "vertices": 1476,
+          "faces": 492,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_054_solid_054.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_055_solid_055.stl",
+          "vertices": 45936,
+          "faces": 15312,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_056_solid_056.stl",
+          "vertices": 2106,
+          "faces": 702,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_057_solid_057.stl",
+          "vertices": 2886,
+          "faces": 962,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_058_solid_058.stl",
+          "vertices": 7734,
+          "faces": 2578,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_059_solid_059.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_060_solid_060.stl",
+          "vertices": 1476,
+          "faces": 492,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_061_solid_061.stl",
+          "vertices": 4008,
+          "faces": 1336,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_062_solid_062.stl",
+          "vertices": 1224,
+          "faces": 408,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_063_solid_063.stl",
+          "vertices": 45930,
+          "faces": 15310,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_064_solid_064.stl",
+          "vertices": 1476,
+          "faces": 492,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_065_solid_065.stl",
+          "vertices": 5694,
+          "faces": 1898,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_066_solid_066.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_067_solid_067.stl",
+          "vertices": 1482,
+          "faces": 494,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_068_solid_068.stl",
+          "vertices": 2916,
+          "faces": 972,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_069_solid_069.stl",
+          "vertices": 2628,
+          "faces": 876,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_070_solid_070.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_071_solid_071.stl",
+          "vertices": 25779,
+          "faces": 8593,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_072_solid_072.stl",
+          "vertices": 600,
+          "faces": 200,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_073_solid_073.stl",
+          "vertices": 1464,
+          "faces": 488,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_074_solid_074.stl",
+          "vertices": 33549,
+          "faces": 11183,
+          "finite": true,
+          "nonzero_extent": true
+        },
+        {
+          "file": "part_075_solid_075.stl",
+          "vertices": 33546,
+          "faces": 11182,
+          "finite": true,
+          "nonzero_extent": true
+        }
+      ],
+      "inertia_checks": [
+        {
+          "link": "pelvis",
+          "principal": [
+            0.0007391792811868361,
+            0.0009391391406304353,
+            0.0010293805281827288
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_hip_pitch_link",
+          "principal": [
+            0.0002133358235629389,
+            0.00026905875649855664,
+            0.0003223311399385045
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_hip_roll_link",
+          "principal": [
+            4.76737727659694e-05,
+            8.848738177245735e-05,
+            0.00010015252646157323
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_hip_yaw_link",
+          "principal": [
+            0.00037889116228701517,
+            0.000783869807104842,
+            0.0008367770106081421
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_knee_link",
+          "principal": [
+            0.0005603934151307706,
+            0.003931889604330337,
+            0.003944189750538895
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_ankle_pitch_link",
+          "principal": [
+            1.611338743794466e-06,
+            1.6113392562055309e-06,
+            2.7101675000000036e-06
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "left_ankle_roll_link",
+          "principal": [
+            6.784817716252627e-05,
+            0.0004955479904606407,
+            0.0005526306713768326
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_hip_pitch_link",
+          "principal": [
+            0.00021333573169742595,
+            0.0002690586499549885,
+            0.0003223310583475856
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_hip_roll_link",
+          "principal": [
+            4.767377300732323e-05,
+            8.848739077749732e-05,
+            0.0001001525272151795
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_hip_yaw_link",
+          "principal": [
+            0.00031989123612903277,
+            0.000716651994928573,
+            0.0007515956289423943
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_knee_link",
+          "principal": [
+            0.0010793263981120343,
+            0.004758938327963361,
+            0.0051451980739246036
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_ankle_pitch_link",
+          "principal": [
+            1.6113380850438773e-06,
+            1.6113390149561194e-06,
+            2.7101667000000024e-06
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "right_ankle_roll_link",
+          "principal": [
+            6.784814218947904e-05,
+            0.0004955479003971439,
+            0.000552630551413377
+          ],
+          "positive": true,
+          "triangle": true
+        },
+        {
+          "link": "torso_link",
+          "principal": [
+            0.02469467092124205,
+            0.038933069703374235,
+            0.051478641375383695
+          ],
+          "positive": true,
+          "triangle": true
+        }
+      ],
+      "limits_ordered": true,
+      "zero_in_limits": true,
+      "documented_default_in_limits": true,
+      "axis_norm_max_error": 1.5899010996633933e-09,
+      "original_loads": {
+        ".urdf": {
+          "ok": true,
+          "nq": 13,
+          "nv": 13
+        },
+        ".xml": {
+          "ok": true,
+          "nq": 20,
+          "nv": 19
+        }
+      },
+      "relocated_urdf_load": {
+        "ok": true,
+        "nq": 13,
+        "nv": 13,
+        "nbody": 14,
+        "ngeom": 87,
+        "nmesh": 75
+      },
+      "relocated_mjcf_load": {
+        "ok": true,
+        "nq": 20,
+        "nv": 19,
+        "nu": 0,
+        "nbody": 15,
+        "ngeom": 87,
+        "nmesh": 75,
+        "mass_kg": 32.656550700000004
+      },
+      "joint_checks": [
+        {
+          "name": "left_hip_pitch_joint",
+          "mjcf_joint_id": 1,
+          "urdf_order": 0,
+          "qpos_adr": 7,
+          "qvel_adr": 6,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 4.099999999951365e-06,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_hip_roll_joint",
+          "mjcf_joint_id": 2,
+          "urdf_order": 1,
+          "qpos_adr": 8,
+          "qvel_adr": 7,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 2.9999999995311555e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_hip_yaw_joint",
+          "mjcf_joint_id": 3,
+          "urdf_order": 2,
+          "qpos_adr": 9,
+          "qvel_adr": 8,
+          "csv_matches": true,
+          "axis_max_error": 0.0,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_knee_joint",
+          "mjcf_joint_id": 4,
+          "urdf_order": 3,
+          "qpos_adr": 10,
+          "qvel_adr": 9,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_ankle_pitch_joint",
+          "mjcf_joint_id": 5,
+          "urdf_order": 4,
+          "qpos_adr": 11,
+          "qvel_adr": 10,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.699999999717818e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "left_ankle_roll_joint",
+          "mjcf_joint_id": 6,
+          "urdf_order": 5,
+          "qpos_adr": 12,
+          "qvel_adr": 11,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.900000000167658e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_hip_pitch_joint",
+          "mjcf_joint_id": 7,
+          "urdf_order": 6,
+          "qpos_adr": 13,
+          "qvel_adr": 12,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 4.099999999951365e-06,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_hip_roll_joint",
+          "mjcf_joint_id": 8,
+          "urdf_order": 7,
+          "qpos_adr": 14,
+          "qvel_adr": 13,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 2.9999999995311555e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_hip_yaw_joint",
+          "mjcf_joint_id": 9,
+          "urdf_order": 8,
+          "qpos_adr": 15,
+          "qvel_adr": 14,
+          "csv_matches": true,
+          "axis_max_error": 0.0,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_knee_joint",
+          "mjcf_joint_id": 10,
+          "urdf_order": 9,
+          "qpos_adr": 16,
+          "qvel_adr": 15,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 0.0,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_ankle_pitch_joint",
+          "mjcf_joint_id": 11,
+          "urdf_order": 10,
+          "qpos_adr": 17,
+          "qvel_adr": 16,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.699999999717818e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "right_ankle_roll_joint",
+          "mjcf_joint_id": 12,
+          "urdf_order": 11,
+          "qpos_adr": 18,
+          "qvel_adr": 17,
+          "csv_matches": true,
+          "axis_max_error": 1.5902700267744763e-09,
+          "limit_max_error_rad": 3.900000000167658e-07,
+          "effort_max_error": 0.0
+        },
+        {
+          "name": "waist_yaw_joint",
+          "mjcf_joint_id": 13,
+          "urdf_order": 12,
+          "qpos_adr": 19,
+          "qvel_adr": 18,
+          "csv_matches": true,
+          "axis_max_error": 0.0,
+          "limit_max_error_rad": 3.9000000002786805e-06,
+          "effort_max_error": 0.0
+        }
+      ],
+      "mjcf_inertia_reconstruction": [
+        {
+          "link": "pelvis",
+          "absolute_max_error": 1.129824106484384e-11,
+          "relative_frobenius_error": 1.0129905751858851e-08
+        },
+        {
+          "link": "left_hip_pitch_link",
+          "absolute_max_error": 2.1929667153378074e-10,
+          "relative_frobenius_error": 7.066492600861757e-07
+        },
+        {
+          "link": "left_hip_roll_link",
+          "absolute_max_error": 3.0496856514466205e-10,
+          "relative_frobenius_error": 3.381692462225858e-06
+        },
+        {
+          "link": "left_hip_yaw_link",
+          "absolute_max_error": 1.9256875835680504e-10,
+          "relative_frobenius_error": 2.1080513421380485e-07
+        },
+        {
+          "link": "left_knee_link",
+          "absolute_max_error": 4.548072998940278e-10,
+          "relative_frobenius_error": 1.264616646731537e-07
+        },
+        {
+          "link": "left_ankle_pitch_link",
+          "absolute_max_error": 2.499999999751372e-12,
+          "relative_frobenius_error": 8.179646866470977e-07
+        },
+        {
+          "link": "left_ankle_roll_link",
+          "absolute_max_error": 3.1784462496860233e-10,
+          "relative_frobenius_error": 6.576786621607348e-07
+        },
+        {
+          "link": "right_hip_pitch_link",
+          "absolute_max_error": 3.331274673701399e-10,
+          "relative_frobenius_error": 9.495659731974731e-07
+        },
+        {
+          "link": "right_hip_roll_link",
+          "absolute_max_error": 3.0997241996484973e-10,
+          "relative_frobenius_error": 3.3659453700707915e-06
+        },
+        {
+          "link": "right_hip_yaw_link",
+          "absolute_max_error": 3.1674003198901846e-10,
+          "relative_frobenius_error": 4.0708994947490644e-07
+        },
+        {
+          "link": "right_knee_link",
+          "absolute_max_error": 3.6411113115471933e-09,
+          "relative_frobenius_error": 6.255807919452504e-07
+        },
+        {
+          "link": "right_ankle_pitch_link",
+          "absolute_max_error": 3.300000000112268e-12,
+          "relative_frobenius_error": 1.1130714553672842e-06
+        },
+        {
+          "link": "right_ankle_roll_link",
+          "absolute_max_error": 4.378017787708133e-10,
+          "relative_frobenius_error": 7.855356903332126e-07
+        },
+        {
+          "link": "torso_link",
+          "absolute_max_error": 4.058060388417717e-08,
+          "relative_frobenius_error": 1.1311951871398937e-06
+        }
+      ],
+      "fk_pose_comparison": [
+        {
+          "pose": "zero",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564,
+          "joint_frame_positions_m": {
+            "pelvis": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "left_hip_pitch_link": [
+              7.6104185e-05,
+              0.049999948,
+              -0.034
+            ],
+            "left_hip_roll_link": [
+              0.044860834185000004,
+              0.105631845,
+              -0.0665
+            ],
+            "left_hip_yaw_link": [
+              0.016360867185000003,
+              0.105675225076,
+              -0.13319999999999999
+            ],
+            "left_knee_link": [
+              0.016405464938000002,
+              0.134975191076,
+              -0.22769999999999999
+            ],
+            "left_ankle_pitch_link": [
+              0.026916107938000002,
+              0.141959200876,
+              -0.5377
+            ],
+            "left_ankle_roll_link": [
+              0.036881848938000006,
+              0.119444005876,
+              -0.5377
+            ],
+            "right_hip_pitch_link": [
+              -7.9911829e-05,
+              -0.052499933,
+              -0.034
+            ],
+            "right_hip_roll_link": [
+              0.045839059171,
+              -0.105769888,
+              -0.0665
+            ],
+            "right_hip_yaw_link": [
+              0.016039094171,
+              -0.105724529201,
+              -0.1165
+            ],
+            "right_knee_link": [
+              0.015994496419,
+              -0.13502449520100002,
+              -0.2277
+            ],
+            "right_ankle_pitch_link": [
+              0.026495245419,
+              -0.13454047791100002,
+              -0.5377000000000001
+            ],
+            "right_ankle_roll_link": [
+              0.046518053419,
+              -0.11957093791100001,
+              -0.5377000000000001
+            ],
+            "torso_link": [
+              -1.195e-09,
+              6.3300001e-09,
+              0.01545
+            ]
+          },
+          "contact_details": [
+            {
+              "geom_ids": [
+                69,
+                72
+              ],
+              "body_names": [
+                "right_knee_link",
+                "right_ankle_roll_link"
+              ],
+              "mesh_names": [
+                null,
+                "part_042_solid_042"
+              ],
+              "distance_m": -0.010012997441038564
+            }
+          ]
+        },
+        {
+          "pose": "documented_default",
+          "position_max_error_m": 1.0464601114465455e-07,
+          "rotation_matrix_max_error": 5.3147048827834054e-11,
+          "contacts": 2,
+          "max_penetration_m": 0.01429624049991511,
+          "contact_details": [
+            {
+              "geom_ids": [
+                36,
+                39
+              ],
+              "body_names": [
+                "left_knee_link",
+                "left_ankle_roll_link"
+              ],
+              "mesh_names": [
+                null,
+                "part_069_solid_069"
+              ],
+              "distance_m": -0.0008194757249152732
+            },
+            {
+              "geom_ids": [
+                69,
+                72
+              ],
+              "body_names": [
+                "right_knee_link",
+                "right_ankle_roll_link"
+              ],
+              "mesh_names": [
+                null,
+                "part_042_solid_042"
+              ],
+              "distance_m": -0.01429624049991511
+            }
+          ]
+        },
+        {
+          "pose": "left_hip_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0640353995464147e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564
+        },
+        {
+          "pose": "left_hip_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0694966092600344e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564
+        },
+        {
+          "pose": "left_hip_yaw_joint_positive_0.1rad",
+          "position_max_error_m": 1.0963355384641105e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564
+        },
+        {
+          "pose": "left_knee_joint_positive_0.1rad",
+          "position_max_error_m": 1.067182129367572e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564
+        },
+        {
+          "pose": "left_ankle_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693301483871709e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564
+        },
+        {
+          "pose": "left_ankle_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564
+        },
+        {
+          "pose": "right_hip_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.01001299744103864
+        },
+        {
+          "pose": "right_hip_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038698
+        },
+        {
+          "pose": "right_hip_yaw_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038562
+        },
+        {
+          "pose": "right_knee_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038752
+        },
+        {
+          "pose": "right_ankle_pitch_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.01193046376045512
+        },
+        {
+          "pose": "right_ankle_roll_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 2.4313158664092047e-11,
+          "contacts": 1,
+          "max_penetration_m": 0.009963013422720657
+        },
+        {
+          "pose": "waist_yaw_joint_positive_0.1rad",
+          "position_max_error_m": 1.0693800000377562e-07,
+          "rotation_matrix_max_error": 0.0,
+          "contacts": 1,
+          "max_penetration_m": 0.010012997441038564
+        }
+      ],
+      "drop_diagnostic": {
+        "steps": 2000,
+        "timestep_s": 0.002,
+        "initial_pose": "model qpos0 (all hinges zero)",
+        "ground_z_m": -0.55,
+        "finite_qpos_qvel_all_steps": true,
+        "final_max_abs_qvel": 0.9504596794152,
+        "warning_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "note": "Unactuated drop; finite values alone do not establish standing stability or mechanical correctness."
+      }
+    }
+  }
+}

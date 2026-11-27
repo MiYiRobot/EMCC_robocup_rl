@@ -1,0 +1,14 @@
+joint_name,urdf_id,mjcf_qpos_adr,mjcf_qvel_adr,parent_link,child_link
+left_hip_pitch_joint,0,7,6,pelvis,left_hip_pitch_link
+left_hip_roll_joint,1,8,7,left_hip_pitch_link,left_hip_roll_link
+left_hip_yaw_joint,2,9,8,left_hip_roll_link,left_hip_yaw_link
+left_knee_joint,3,10,9,left_hip_yaw_link,left_knee_link
+left_ankle_pitch_joint,4,11,10,left_knee_link,left_ankle_pitch_link
+left_ankle_roll_joint,5,12,11,left_ankle_pitch_link,left_ankle_roll_link
+right_hip_pitch_joint,6,13,12,pelvis,right_hip_pitch_link
+right_hip_roll_joint,7,14,13,right_hip_pitch_link,right_hip_roll_link
+right_hip_yaw_joint,8,15,14,right_hip_roll_link,right_hip_yaw_link
+right_knee_joint,9,16,15,right_hip_yaw_link,right_knee_link
+right_ankle_pitch_joint,10,17,16,right_knee_link,right_ankle_pitch_link
+right_ankle_roll_joint,11,18,17,right_ankle_pitch_link,right_ankle_roll_link
+waist_yaw_joint,12,19,18,pelvis,torso_link

@@ -1,0 +1,1140 @@
+{
+  "robot_name": "robotcup",
+  "coordinate_schema_version": 3,
+  "coordinate_frame": "z_up_x_forward",
+  "links": [
+    {
+      "link_id": "link_001",
+      "name": "pelvis",
+      "part_ids": [
+        "part_075",
+        "part_007",
+        "part_034",
+        "part_027",
+        "part_044",
+        "part_025"
+      ],
+      "mass": 3.7005116,
+      "inertia": {
+        "ixx": 0.0010293801164311708,
+        "iyy": 0.0009391395370160103,
+        "izz": 0.0007391793040760389,
+        "ixy": -1.9577136300683964e-07,
+        "ixz": 3.1891109690142986e-08,
+        "iyz": 7.11170836746058e-08
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 3.7005116,
+        "com_xyz_cad": [
+          -465.28281739751026,
+          -83.46792492195766,
+          225.22095929997033
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.0010293801164311708,
+          "iyy": 0.0009391395370160103,
+          "izz": 0.0007391793040760389,
+          "ixy": -1.9577136300683964e-07,
+          "ixz": 3.1891109690142986e-08,
+          "iyz": 7.11170836746058e-08
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.0006713331437581297,
+        "geometry_mass_kg_before_override": 0.2906109277877404,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_003",
+      "name": "left_hip_pitch_link",
+      "part_ids": [
+        "part_056",
+        "part_058",
+        "part_074"
+      ],
+      "mass": 1.891116,
+      "inertia": {
+        "ixx": 0.00032169362867961305,
+        "iyy": 0.00024011591232616226,
+        "izz": 0.00024291618191918824,
+        "ixy": -5.452505848878399e-06,
+        "ixz": -2.5251194945177662e-06,
+        "iyz": 2.8100066160624395e-05
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 1.891116,
+        "com_xyz_cad": [
+          -446.0611091428369,
+          15.197207744111827,
+          168.38019742242983
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.00032169362867961305,
+          "iyy": 0.00024011591232616226,
+          "izz": 0.00024291618191918824,
+          "ixy": -5.452505848878399e-06,
+          "ixz": -2.5251194945177662e-06,
+          "iyz": 2.8100066160624395e-05
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.00017478808293483965,
+        "geometry_mass_kg_before_override": 0.20974569952180758,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_004",
+      "name": "left_hip_roll_link",
+      "part_ids": [
+        "part_048"
+      ],
+      "mass": 0.1904737,
+      "inertia": {
+        "ixx": 8.556197669295754e-05,
+        "iyy": 8.848737475012267e-05,
+        "izz": 6.226432937733347e-05,
+        "ixy": 4.451087611908898e-09,
+        "ixz": -2.3511882454898473e-05,
+        "iyz": 3.578389584577696e-08
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 0.1904737,
+        "com_xyz_cad": [
+          -428.4744850040599,
+          22.178781318096153,
+          129.99694429240907
+        ],
+        "inertia_com_cad": {
+          "ixx": 8.556197669295754e-05,
+          "iyy": 8.848737475012267e-05,
+          "izz": 6.226432937733347e-05,
+          "ixy": 4.451087611908898e-09,
+          "ixz": -2.3511882454898473e-05,
+          "iyz": 3.578389584577696e-08
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 7.019656662741921e-05,
+        "geometry_mass_kg_before_override": 0.08423587995290305,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_005",
+      "name": "left_hip_yaw_link",
+      "part_ids": [
+        "part_047",
+        "part_049",
+        "part_055",
+        "part_065"
+      ],
+      "mass": 2.0613637,
+      "inertia": {
+        "ixx": 0.0007838721569180605,
+        "iyy": 0.0008351213878036812,
+        "izz": 0.00038054442984429603,
+        "ixy": 3.952964311936227e-07,
+        "ixz": 7.511287022383934e-07,
+        "iyz": 2.745313672979401e-05
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 2.0613637,
+        "com_xyz_cad": [
+          -448.97537386108837,
+          24.466598587333998,
+          37.40374340372583
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.0007838721569180605,
+          "iyy": 0.0008351213878036812,
+          "izz": 0.00038054442984429603,
+          "ixy": 3.952964311936227e-07,
+          "ixz": 7.511287022383934e-07,
+          "iyz": 2.745313672979401e-05
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.00028479664040545206,
+        "geometry_mass_kg_before_override": 0.3417559684865425,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_006",
+      "name": "left_knee_link",
+      "part_ids": [
+        "part_050",
+        "part_051",
+        "part_052",
+        "part_053",
+        "part_057",
+        "part_059",
+        "part_060",
+        "part_061",
+        "part_062",
+        "part_063",
+        "part_064",
+        "part_066",
+        "part_068",
+        "part_070",
+        "part_071",
+        "part_073",
+        "part_054",
+        "part_067"
+      ],
+      "mass": 2.7418033,
+      "inertia": {
+        "ixx": 0.0039285345142739585,
+        "iyy": 0.00391447970568432,
+        "izz": 0.0005948683601190539,
+        "ixy": 1.0850150254233007e-05,
+        "ixz": 0.0002047675097032552,
+        "iyz": -0.00027055814420500656
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 2.7418033,
+        "com_xyz_cad": [
+          -441.84616302266846,
+          39.930698015031346,
+          -119.10479856033693
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.0039285345142739585,
+          "iyy": 0.00391447970568432,
+          "izz": 0.0005948683601190539,
+          "ixy": 1.0850150254233007e-05,
+          "ixz": 0.0002047675097032552,
+          "iyz": -0.00027055814420500656
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.0005255286980708777,
+        "geometry_mass_kg_before_override": 0.6314780142546219,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_007",
+      "name": "left_ankle_pitch_link",
+      "part_ids": [
+        "part_072"
+      ],
+      "mass": 0.0360565,
+      "inertia": {
+        "ixx": 1.6113389404352466e-06,
+        "iyy": 1.611339096661958e-06,
+        "izz": 2.710167531016238e-06,
+        "ixy": -2.35884029855091e-13,
+        "ixz": 2.2026187195460794e-14,
+        "iyz": -5.651933830707919e-14
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 0.0360565,
+        "com_xyz_cad": [
+          -438.3990169125894,
+          35.993904356359536,
+          -305.3297970929136
+        ],
+        "inertia_com_cad": {
+          "ixx": 1.6113389404352466e-06,
+          "iyy": 1.611339096661958e-06,
+          "izz": 2.710167531016238e-06,
+          "ixy": -2.35884029855091e-13,
+          "ixz": 2.2026187195460794e-14,
+          "iyz": -5.651933830707919e-14
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 1.3114807925416627e-05,
+        "geometry_mass_kg_before_override": 0.015737769510499953,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_008",
+      "name": "left_ankle_roll_link",
+      "part_ids": [
+        "part_069"
+      ],
+      "mass": 0.3967452,
+      "inertia": {
+        "ixx": 6.80578791584353e-05,
+        "iyy": 0.0004955469999082644,
+        "izz": 0.0005524219602987342,
+        "ixy": 6.507012562611739e-07,
+        "ixz": 1.0056631275869899e-05,
+        "iyz": -1.5307611142536424e-08
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 0.3967452,
+        "com_xyz_cad": [
+          -378.98350235840013,
+          35.903465969725836,
+          -328.8130511734321
+        ],
+        "inertia_com_cad": {
+          "ixx": 6.80578791584353e-05,
+          "iyy": 0.0004955469999082644,
+          "izz": 0.0005524219602987342,
+          "ixy": 6.507012562611739e-07,
+          "ixz": 1.0056631275869899e-05,
+          "iyz": -1.5307611142536424e-08
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.00014622459936828737,
+        "geometry_mass_kg_before_override": 0.17546951924194484,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_009",
+      "name": "right_hip_pitch_link",
+      "part_ids": [
+        "part_021",
+        "part_030",
+        "part_036"
+      ],
+      "mass": 1.891116,
+      "inertia": {
+        "ixx": 0.0003217259757216481,
+        "iyy": 0.0002400833801013709,
+        "izz": 0.00024291607670940999,
+        "ixy": 5.204121949530223e-06,
+        "ixz": -2.6106512587912684e-06,
+        "iyz": -2.809224511368842e-05
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 1.891116,
+        "com_xyz_cad": [
+          -446.3615511103789,
+          -182.18589201124232,
+          168.38019798032406
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.0003217259757216481,
+          "iyy": 0.0002400833801013709,
+          "izz": 0.00024291607670940999,
+          "ixy": 5.204121949530223e-06,
+          "ixz": -2.6106512587912684e-06,
+          "iyz": -2.809224511368842e-05
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.00017478806308230164,
+        "geometry_mass_kg_before_override": 0.20974567569876196,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_010",
+      "name": "right_hip_roll_link",
+      "part_ids": [
+        "part_006"
+      ],
+      "mass": 0.1904737,
+      "inertia": {
+        "ixx": 8.556197156990964e-05,
+        "iyy": 8.848738351262165e-05,
+        "izz": 6.226433525850837e-05,
+        "ixy": 4.452753982933211e-09,
+        "ixz": -2.3511885131020215e-05,
+        "iyz": 3.579179807874329e-08
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 0.1904737,
+        "com_xyz_cad": [
+          -428.79625990612374,
+          -189.22098023287205,
+          129.9969425250469
+        ],
+        "inertia_com_cad": {
+          "ixx": 8.556197156990964e-05,
+          "iyy": 8.848738351262165e-05,
+          "izz": 6.226433525850837e-05,
+          "ixy": 4.452753982933211e-09,
+          "ixz": -2.3511885131020215e-05,
+          "iyz": 3.579179807874329e-08
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 7.01965692141615e-05,
+        "geometry_mass_kg_before_override": 0.0842358830569938,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_011",
+      "name": "right_hip_yaw_link",
+      "part_ids": [
+        "part_008",
+        "part_009",
+        "part_014",
+        "part_024"
+      ],
+      "mass": 1.9951382,
+      "inertia": {
+        "ixx": 0.000712434581219636,
+        "iyy": 0.000738457334682008,
+        "izz": 0.000317866138291823,
+        "ixy": 1.0666182294297603e-05,
+        "ixz": 2.2174241539840816e-06,
+        "iyz": -2.449518339205937e-05
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 1.9951382,
+        "com_xyz_cad": [
+          -449.76005112628286,
+          -191.63899397156086,
+          37.308209777439984
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.000712434581219636,
+          "iyy": 0.000738457334682008,
+          "izz": 0.000317866138291823,
+          "ixy": 1.0666182294297603e-05,
+          "ixz": 2.2174241539840816e-06,
+          "iyz": -2.449518339205937e-05
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.00028363813037990453,
+        "geometry_mass_kg_before_override": 0.3119488436927009,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_012",
+      "name": "right_knee_link",
+      "part_ids": [
+        "part_004",
+        "part_010",
+        "part_011",
+        "part_012",
+        "part_013",
+        "part_015",
+        "part_016",
+        "part_018",
+        "part_020",
+        "part_022",
+        "part_023",
+        "part_026",
+        "part_028",
+        "part_029",
+        "part_031",
+        "part_033",
+        "part_040",
+        "part_046"
+      ],
+      "mass": 2.9639211,
+      "inertia": {
+        "ixx": 0.004954508701408972,
+        "iyy": 0.0051834489986189065,
+        "izz": 0.0011363169896153969,
+        "ixy": -0.0001693042870069277,
+        "ixz": 0.0001626368409546991,
+        "iyz": 0.00028883652269595254
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 2.9639211,
+        "com_xyz_cad": [
+          -439.8763058825597,
+          -205.7860421552947,
+          -118.43184763237713
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.004954508701408972,
+          "iyy": 0.0051834489986189065,
+          "izz": 0.0011363169896153969,
+          "ixy": -0.0001693042870069277,
+          "ixz": 0.0001626368409546991,
+          "iyz": 0.00028883652269595254
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.0005367315602426871,
+        "geometry_mass_kg_before_override": 0.7938400756859464,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_013",
+      "name": "right_ankle_pitch_link",
+      "part_ids": [
+        "part_032"
+      ],
+      "mass": 0.0360565,
+      "inertia": {
+        "ixx": 1.6113381406729435e-06,
+        "iyy": 1.6113390259617506e-06,
+        "izz": 2.7101667230941058e-06,
+        "ixy": 1.169794598356114e-13,
+        "ixz": -4.656883570429201e-14,
+        "iyz": 2.966917204524719e-14
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 0.0360565,
+        "com_xyz_cad": [
+          -438.7627987724113,
+          -203.00581878668623,
+          -305.3297978650692
+        ],
+        "inertia_com_cad": {
+          "ixx": 1.6113381406729435e-06,
+          "iyy": 1.6113390259617506e-06,
+          "izz": 2.7101667230941058e-06,
+          "ixy": 1.169794598356114e-13,
+          "ixz": -4.656883570429201e-14,
+          "iyz": 2.966917204524719e-14
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 1.3114806234811751e-05,
+        "geometry_mass_kg_before_override": 0.015737767481774103,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_014",
+      "name": "right_ankle_roll_link",
+      "part_ids": [
+        "part_042"
+      ],
+      "mass": 0.3967452,
+      "inertia": {
+        "ixx": 6.805784415068558e-05,
+        "iyy": 0.0004955469120350184,
+        "izz": 0.0005524218380795399,
+        "ixy": 6.50680355290582e-07,
+        "ixz": 1.0056630518229814e-05,
+        "iyz": -1.530637941448329e-08
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 0.3967452,
+        "com_xyz_cad": [
+          -379.3472929925751,
+          -203.096253113538,
+          -328.81305066909505
+        ],
+        "inertia_com_cad": {
+          "ixx": 6.805784415068558e-05,
+          "iyy": 0.0004955469120350184,
+          "izz": 0.0005524218380795399,
+          "ixy": 6.50680355290582e-07,
+          "ixz": 1.0056630518229814e-05,
+          "iyz": -1.530637941448329e-08
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.00014622457693039834,
+        "geometry_mass_kg_before_override": 0.17546949231647802,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    },
+    {
+      "link_id": "link_015",
+      "name": "torso_link",
+      "part_ids": [
+        "part_037",
+        "part_001",
+        "part_002",
+        "part_003",
+        "part_005",
+        "part_017",
+        "part_019",
+        "part_035",
+        "part_038",
+        "part_039",
+        "part_041",
+        "part_043",
+        "part_045"
+      ],
+      "mass": 14.16503,
+      "inertia": {
+        "ixx": 0.051475446771374986,
+        "iyy": 0.03893309895553295,
+        "izz": 0.024697835631210426,
+        "ixy": -2.5214442239765658e-05,
+        "ixz": -0.00029012007583090947,
+        "iyz": 1.8038255329752688e-05
+      },
+      "visual_meshes": [],
+      "collision_meshes": [],
+      "sites": [],
+      "mass_properties": {
+        "source": "user_supplied_mass_override",
+        "mass": 14.16503,
+        "com_xyz_cad": [
+          -464.11464318922197,
+          -82.33509247959628,
+          411.9348741634099
+        ],
+        "inertia_com_cad": {
+          "ixx": 0.051475446771374986,
+          "iyy": 0.03893309895553295,
+          "izz": 0.024697835631210426,
+          "ixy": -2.5214442239765658e-05,
+          "ixz": -0.00029012007583090947,
+          "iyz": 1.8038255329752688e-05
+        },
+        "quality": "exact_mesh",
+        "units": "kg_m2",
+        "volume_m3": 0.004760695665936163,
+        "geometry_mass_kg_before_override": 5.712834799123395,
+        "inertia_status": "legacy_CAD_geometry_not_updated_for_mass_override"
+      },
+      "collision": {
+        "schema_version": 1,
+        "mode": "legacy_mesh",
+        "shapes": []
+      },
+      "mass_source": "user_supplied_2026-10-23"
+    }
+  ],
+  "joints": [
+    {
+      "joint_id": "left_hip_pitch_joint",
+      "name": "left_hip_pitch_joint",
+      "type": "revolute",
+      "parent": "pelvis",
+      "child": "left_hip_pitch_link",
+      "origin": {
+        "xyz": [
+          -465.20477150499244,
+          -33.46537598000762,
+          198.37020478
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.0015221100024200042,
+        0.9999988415898993,
+        0
+      ],
+      "limit": {
+        "lower": -2.5132741228718345,
+        "upper": 2.8797932657906435,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "left_hip_roll_joint",
+      "name": "left_hip_roll_joint",
+      "type": "revolute",
+      "parent": "left_hip_pitch_link",
+      "child": "left_hip_roll_link",
+      "origin": {
+        "xyz": [
+          -420.42004189003194,
+          22.166521268998583,
+          165.87020478
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.9999988415898993,
+        -0.0015221100024200042,
+        0
+      ],
+      "limit": {
+        "lower": -0.5235987755982988,
+        "upper": 2.9670597283903604,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "left_hip_yaw_joint",
+      "name": "left_hip_yaw_joint",
+      "type": "revolute",
+      "parent": "left_hip_roll_link",
+      "child": "left_hip_yaw_link",
+      "origin": {
+        "xyz": [
+          -448.92000887500006,
+          22.20990134500002,
+          99.17020478
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "limit": {
+        "lower": -1.57,
+        "upper": 1.57,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "left_knee_joint",
+      "name": "left_knee_joint",
+      "type": "revolute",
+      "parent": "left_hip_yaw_link",
+      "child": "left_knee_link",
+      "origin": {
+        "xyz": [
+          -448.8754111224925,
+          51.50986740998857,
+          4.670204780000006
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.0015221100024200042,
+        0.9999988415898993,
+        0
+      ],
+      "limit": {
+        "lower": -1.57,
+        "upper": 1.57,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "left_ankle_pitch_joint",
+      "name": "left_ankle_pitch_joint",
+      "type": "revolute",
+      "parent": "left_knee_link",
+      "child": "left_ankle_pitch_link",
+      "origin": {
+        "xyz": [
+          -438.3647685224925,
+          58.49387716997335,
+          -305.32979521999994
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.0015221100024200042,
+        0.9999988415898993,
+        0
+      ],
+      "limit": {
+        "lower": -0.8726646259971648,
+        "upper": 0.5235987755982988,
+        "effort": 36,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "left_ankle_roll_joint",
+      "name": "left_ankle_roll_joint",
+      "type": "revolute",
+      "parent": "left_ankle_pitch_link",
+      "child": "left_ankle_roll_link",
+      "origin": {
+        "xyz": [
+          -428.39902754000764,
+          35.978682155007654,
+          -305.32979521999994
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.9999988415898994,
+        -0.0015221100024200044,
+        0
+      ],
+      "limit": {
+        "lower": -0.2617993877991494,
+        "upper": 0.2617993877991494,
+        "effort": 36,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "right_hip_pitch_joint",
+      "name": "right_hip_pitch_joint",
+      "type": "revolute",
+      "parent": "pelvis",
+      "child": "right_hip_pitch_link",
+      "origin": {
+        "xyz": [
+          -465.36078751899095,
+          -135.9652572450243,
+          198.37020478000002
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.0015221100024200044,
+        0.9999988415898994,
+        0
+      ],
+      "limit": {
+        "lower": -2.5132741228718345,
+        "upper": 2.8797932657906435,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "right_hip_roll_joint",
+      "name": "right_hip_roll_joint",
+      "type": "revolute",
+      "parent": "right_hip_pitch_link",
+      "child": "right_hip_roll_link",
+      "origin": {
+        "xyz": [
+          -419.4418169499908,
+          -189.23521256398323,
+          165.87020478
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.9999988415898993,
+        -0.0015221100024200042,
+        0
+      ],
+      "limit": {
+        "lower": -2.9670597283903604,
+        "upper": 0.5235987755982988,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "right_hip_yaw_joint",
+      "name": "right_hip_yaw_joint",
+      "type": "revolute",
+      "parent": "right_hip_roll_link",
+      "child": "right_hip_yaw_link",
+      "origin": {
+        "xyz": [
+          -449.24178242500005,
+          -189.18985376499998,
+          115.87020478
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "limit": {
+        "lower": -1.57,
+        "upper": 1.57,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "right_knee_joint",
+      "name": "right_knee_joint",
+      "type": "revolute",
+      "parent": "right_hip_yaw_link",
+      "child": "right_knee_link",
+      "origin": {
+        "xyz": [
+          -449.28638017749245,
+          -218.48981982000382,
+          4.670204780000006
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.0015221100024200042,
+        0.9999988415898993,
+        0
+      ],
+      "limit": {
+        "lower": -1.57,
+        "upper": 1.57,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "right_ankle_pitch_joint",
+      "name": "right_ankle_pitch_joint",
+      "type": "revolute",
+      "parent": "right_knee_link",
+      "child": "right_ankle_pitch_link",
+      "origin": {
+        "xyz": [
+          -438.78563128249243,
+          -218.00580253001144,
+          -305.32979521999994
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.0015221100024200042,
+        0.9999988415898993,
+        0
+      ],
+      "limit": {
+        "lower": -0.8726646259971648,
+        "upper": 0.5235987755982988,
+        "effort": 36,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "right_ankle_roll_joint",
+      "name": "right_ankle_roll_joint",
+      "type": "revolute",
+      "parent": "right_ankle_pitch_link",
+      "child": "right_ankle_roll_link",
+      "origin": {
+        "xyz": [
+          -418.7628228400381,
+          -203.0362620850227,
+          -305.32979521999994
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0.9999988415898994,
+        -0.0015221100024200044,
+        0
+      ],
+      "limit": {
+        "lower": -0.2617993877991494,
+        "upper": 0.2617993877991494,
+        "effort": 36,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "manual"
+    },
+    {
+      "joint_id": "waist_yaw_joint",
+      "name": "waist_yaw_joint",
+      "type": "revolute",
+      "parent": "pelvis",
+      "child": "torso_link",
+      "origin": {
+        "xyz": [
+          -465.28087688500005,
+          -83.46531806499993,
+          247.82020478
+        ],
+        "rpy": [
+          0,
+          0,
+          0
+        ]
+      },
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "limit": {
+        "lower": -2.6179938779914944,
+        "upper": 2.6179938779914944,
+        "effort": 60,
+        "velocity": 5
+      },
+      "actuation": "auto",
+      "frame_orientation_mode": "axis_aligned"
+    }
+  ],
+  "base_origin_mode": "cad_original",
+  "base_origin_xyz": [
+    -465.28087569,
+    -83.465324395,
+    232.37020445000002
+  ]
+}

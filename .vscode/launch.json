@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "SF TRON2A Play",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/rsl_rl/play.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "--task", "Isaac-Limx-SF-TRON2A-Blind-Flat-Play-v0",
+                "--num_envs", "1",
+                "--checkpoint_path", "${workspaceFolder}/logs/rsl_rl/sf_tron_2a_flat/2026-11-04_21-42-03/model_30000.pt"
+            ],
+            "envFile": "${workspaceFolder}/.vscode/.env",
+            "justMyCode": false,
+            "subProcess": true
+        },
+        {
+            "name": "SF TRON2A Play (headless video)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/rsl_rl/play.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "args": [
+                "--task", "Isaac-Limx-SF-TRON2A-Blind-Flat-Play-v0",
+                "--num_envs", "1",
+                "--headless",
+                "--video",
+                "--video_length", "2000",
+                "--checkpoint_path", "${workspaceFolder}/logs/rsl_rl/sf_tron_2a_flat/2026-11-04_21-42-03/model_30000.pt"
+            ],
+            "envFile": "${workspaceFolder}/.vscode/.env",
+            "justMyCode": false,
+            "subProcess": true
+        }
+    ]
+}
