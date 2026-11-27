@@ -1,0 +1,27 @@
+# 高擎电机配置。修改后无需重新编译（用 --params-file 指定本文件，或修改后 colcon build 安装到 share 目录）
+ht_fdcan_motor:
+  ros__parameters:
+    # ---------------- 调试器 ----------------
+    device: ""                # 串口路径；空 = 自动找 /dev/serial/by-id/*fdcanusb*（找不到用 /dev/ttyACM0）
+    brs: true                 # CAN-FD 数据段比特率切换；通讯不稳定时改 false
+    timeout_us: 30000         # 等待回复的超时（微秒）；收齐回复就立即返回，不会拖慢控制周期
+    require_all_online: false # true：有电机没回复时直接报错退出
+
+    # ---------------- 电机 ----------------
+    data_type: "int32"        # 通信数据类型 int8 / int16 / int32 / float，推荐 int32
+    motor_ids: [1, 2, 3, 4, 5, 6]
+    motor_names: ["motor_1", "motor_2", "motor_3", "motor_4", "motor_5", "motor_6"]  # 可删掉这一行，默认 motor_<id>
+    # 电机型号，决定扭矩系数（只影响力矩的换算）。不写 motor_models 时全部使用 default_model
+    # 可选: M3536_32 M4438_30 M4438_32 M4538_19 M5043_20 M5046_20 M5047_09 M5047_36
+    #       M6056_36 M7256_35 M60SG_35 M60BM_35 NONE(不修正)
+    default_model: "NONE"
+    # motor_models: ["M4538_19", "M4538_19", "M4538_19", "M4538_19", "M4538_19", "M4538_19"]  # 每个电机单独指定
+
+    # ---------------- 测试节点 motor_test_node ----------------
+    test_mode: "status"       # status: 读状态 / vel: 速度控制 / stop: 停止所有电机
+    # test_ids: [1, 2]        # 参与测试的电机，不写 = 所有在线电机（注意：ROS 2 的 yaml 不支持写空列表 []）
+    speed: 0.05               # vel 模式速度（圈/s），可为负
+    duration: 3.0             # vel 模式转动时间（秒）
+    max_speed: 0.2            # 软件限速（圈/s），speed 超过则拒绝运行
+    rate_hz: 50.0             # 控制/读取频率
+    print_period: 0.5         # 打印间隔（秒）

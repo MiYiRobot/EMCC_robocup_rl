@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ht_fdcan_motor</name>
+  <version>0.1.0</version>
+  <description>高擎电机 CAN-FD 驱动（高擎 USB 转 CANFD 调试器 / fdcanusb），封装 fdcan 协议文档第三章的控制函数</description>
+  <maintainer email="old6@todo.todo">old6</maintainer>
+  <license>TODO</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

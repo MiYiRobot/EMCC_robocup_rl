@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "name": "ROS 2 Humble",
+      "compilerPath": "/usr/bin/g++",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64",
+      "includePath": [
+        "${workspaceFolder}/src/**",
+        "${workspaceFolder}/src/ht_fdcan_motor/include",
+        "${workspaceFolder}/install/ht_fdcan_motor/include",
+        "/opt/ros/humble/include/**",
+        "/usr/include",
+        "/usr/local/include"
+      ],
+      "defines": [],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/src",
+          "${workspaceFolder}/install/ht_fdcan_motor/include",
+          "/opt/ros/humble/include",
+          "/usr/include",
+          "/usr/local/include"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}
