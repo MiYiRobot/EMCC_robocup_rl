@@ -1,0 +1,8 @@
+hiwonder_imu:
+  ros__parameters:
+    port: /dev/ttyUSB0      # 串口；换口后可改成 /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0
+    baud: 115200            # 需与模块设置一致
+    frame_id: imu_link
+    timeout_sec: 0.1        # 数据超过这个时间未更新视为无效
+    print_period: 0.5       # 打印姿态角的间隔（秒）
+    publish_mag: false      # true 时发布 /imu/mag（原始计数值，未标定）

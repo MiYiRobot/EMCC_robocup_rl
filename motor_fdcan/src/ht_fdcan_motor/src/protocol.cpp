@@ -201,7 +201,7 @@ const char* mode_name(uint8_t m) {
     case 2: case 3: case 4: return "准备中";
     case mode::kVoltageDq: return "DQ电压";
     case mode::kCurrentDq: return "DQ电流";
-    case mode::kPosition: return "位置";
+    case mode::kPosition: return "闭环控制";  // 速度/位置/力矩/梯形/位置速度最大力矩等都用这个模式号
     case mode::kTimeout: return "超时";
     case mode::kBrake: return "刹车";
     case mode::kMit: return "运控";

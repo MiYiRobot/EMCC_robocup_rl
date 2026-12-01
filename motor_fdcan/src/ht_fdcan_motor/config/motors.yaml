@@ -1,27 +1,125 @@
-# 高擎电机配置。修改后无需重新编译（用 --params-file 指定本文件，或修改后 colcon build 安装到 share 目录）
+# 高擎电机配置
+#
+# 规则：
+#   * 写了的参数按参数来；没写的参数能自动检测就自动检测，否则用默认值。
+#   * 不用的项请删掉或注释掉，不要写成 "device:" 这样的空值（ROS 2 会解析失败）；空字符串写 ""。
+#   * 数量和配置对不上会在启动时报错：
+#       CANboard_num 与 board1~boardN 的个数、board 个数与插着的调试器个数、
+#       motor_num 与 motor1~motorK 的个数（或与总线上扫描到的电机个数）。
+#   * board 和 motor 的编号都要从 1 开始连续（board1、board2...，motor1、motor2...）。
 ht_fdcan_motor:
   ros__parameters:
-    # ---------------- 调试器 ----------------
-    device: ""                # 串口路径；空 = 自动找 /dev/serial/by-id/*fdcanusb*（找不到用 /dev/ttyACM0）
-    brs: true                 # CAN-FD 数据段比特率切换；通讯不稳定时改 false
-    timeout_us: 30000         # 等待回复的超时（微秒）；收齐回复就立即返回，不会拖慢控制周期
-    require_all_online: false # true：有电机没回复时直接报错退出
-
-    # ---------------- 电机 ----------------
+    # ================= 全局设置（也是每块板的默认值，可在 board 里单独覆盖） =================
+    CANboard_num: 1           # CAN 板（调试器）数量。不写 = board 的个数；board 也不写 = 自动检测到的调试器个数
     data_type: "int32"        # 通信数据类型 int8 / int16 / int32 / float，推荐 int32
-    motor_ids: [1, 2, 3, 4, 5, 6]
-    motor_names: ["motor_1", "motor_2", "motor_3", "motor_4", "motor_5", "motor_6"]  # 可删掉这一行，默认 motor_<id>
-    # 电机型号，决定扭矩系数（只影响力矩的换算）。不写 motor_models 时全部使用 default_model
-    # 可选: M3536_32 M4438_30 M4438_32 M4538_19 M5043_20 M5046_20 M5047_09 M5047_36
-    #       M6056_36 M7256_35 M60SG_35 M60BM_35 NONE(不修正)
-    default_model: "NONE"
-    # motor_models: ["M4538_19", "M4538_19", "M4538_19", "M4538_19", "M4538_19", "M4538_19"]  # 每个电机单独指定
+    brs: true                 # CAN-FD 数据段比特率切换；通讯不稳定时改 false
+    timeout_us: 30000         # 等待回复的超时（微秒）；收齐回复就立即返回
+    default_type: "NONE"      # 电机型号默认值（没写 type 的电机用它）
+    require_all_online: false # true：配置的电机有没回复的就报错退出；false 只警告
+    scan_max_id: 32           # 自动扫描电机时扫描的 ID 范围 1~scan_max_id
 
-    # ---------------- 测试节点 motor_test_node ----------------
-    test_mode: "status"       # status: 读状态 / vel: 速度控制 / stop: 停止所有电机
-    # test_ids: [1, 2]        # 参与测试的电机，不写 = 所有在线电机（注意：ROS 2 的 yaml 不支持写空列表 []）
-    speed: 0.05               # vel 模式速度（圈/s），可为负
+    # 电机型号 type 可选（决定扭矩系数，只影响力矩换算）:
+    #   M3536_32 M4438_30 M4438_32 M4538_19 M5043_20 M5046_20 M5047_09 M5047_36
+    #   M6056_36 M7256_35 M60SG_35 M60BM_35 NONE(不修正)
+
+    # ================= 每块板 =================
+    board1:
+      # 调试器串口，写 "/dev/ttyACM0" 或 "ttyACM0" 都可以。不写或 "" = 自动分配检测到的调试器。
+      # 查看当前有哪些调试器: ls /dev/ttyACM*
+      device: "/dev/ttyACM0"
+      motor_num: 6            # 电机数量，必须与下面 motor1~motorN 的个数一致；不写 motor 时与扫描到的个数比较
+      # data_type / brs / timeout_us / default_type 也可以写在这里，只对本板生效
+      motor:                  # 整个 motor 不写 = 自动扫描总线上的电机
+        motor1:
+          id: 1               # 电机 ID。不写 = 编号（motor3 -> 3）
+          type: "M7256_35"        # 电机型号。不写 = default_type
+          name: "motor1"      # 电机名字，所有板之间不能重复。不写 = board<板号>_motor<编号>
+          pos_limit_enable: true  # 位置限值，单位 圈
+          pos_upper: 1.0
+          pos_lower: -1.0
+          tor_limit_enable: false  # 力矩限值，单位 Nm，要求 tor_lower <= 0 <= tor_upper
+          tor_upper: 5.0
+          tor_lower: -3.0
+        motor2:
+          id: 2
+          type: "M6056_36"
+          name: "motor2"
+          pos_limit_enable: true
+          pos_upper: 1.0
+          pos_lower: -1.0
+          tor_limit_enable: false
+          tor_upper: 5.0
+          tor_lower: -3.0
+        motor3:
+          id: 3
+          type: "M6056_36"
+          name: "motor3"
+          pos_limit_enable: true
+          pos_upper: 1.0
+          pos_lower: -1.0
+          tor_limit_enable: false
+          tor_upper: 5.0
+          tor_lower: -3.0
+        motor4:
+          id: 4
+          type: "M6056_36"
+          name: "motor4"
+          pos_limit_enable: true
+          pos_upper: 1.0
+          pos_lower: -1.0
+          tor_limit_enable: false
+          tor_upper: 5.0
+          tor_lower: -3.0
+        motor5:
+          id: 5
+          type: "M6056_36"
+          name: "motor5"
+          pos_limit_enable: true
+          pos_upper: 1.0
+          pos_lower: -1.0
+          tor_limit_enable: false
+          tor_upper: 5.0
+          tor_lower: -3.0
+        motor6:
+          id: 6
+          type: "M6056_36"
+          name: "motor6"
+          pos_limit_enable: true
+          pos_upper: 1.0
+          pos_lower: -1.0
+          tor_limit_enable: false
+          tor_upper: 5.0
+          tor_lower: -3.0
+
+    # 第二块板示例（同时把 CANboard_num 改成 2）：
+    # board2:
+    #   device: "/dev/ttyACM1"
+    #   motor_num: 2
+    #   motor:
+    #     motor1: {id: 1, type: "M4538_19", name: "left_hip"}
+    #     motor2: {id: 2, type: "M4538_19", name: "left_knee"}
+
+    # ================= 测试节点 motor_test_node =================
+    test_mode: "mit"       # status: 读状态 / vel: 速度控制 / mit: 运控模式测试 / mixed: 每个电机不同指令 / latency: 实时性测试 / stop: 停止所有电机
+    # test_motors: ["motor5"]   # 参与测试的电机名字，不写 = 所有在线电机（不要写空列表 []）
+    # test_motors: ["motor1","motor2","motor3","motor4","motor5","motor6"]   # 参与测试的电机名字，不写 = 所有在线电机（不要写空列表 []）
+    speed: -0.1               # vel 模式速度（圈/s），可为负
     duration: 3.0             # vel 模式转动时间（秒）
-    max_speed: 0.2            # 软件限速（圈/s），speed 超过则拒绝运行
-    rate_hz: 50.0             # 控制/读取频率
-    print_period: 0.5         # 打印间隔（秒）
+    max_speed: 0.5            # 软件限速（圈/s），speed 超过则拒绝运行
+    rate_hz: 500.0             # 控制/读取频率
+    print_period: 1.0         # 打印间隔（秒）
+    # mit 模式：力矩 = mit_kp × 位置偏差 + mit_kd × 速度偏差 + mit_tqe，目标速度用 speed
+    mit_kp: 20.0               # 0~50；不为 0 时 mit_kd 不能为 0
+    mit_kd: 5.0              # 0~20
+    mit_tqe: 0.5              # 前馈力矩 Nm，|mit_tqe| <= 1
+    mit_send: "many"         # many: 一拖多，每块板一帧，频率高 / single: 每台电机单独一帧
+    # mixed 模式：每个电机各自的指令，格式 "电机名:指令[:数值]"
+    #   vel:速度(圈/s)   pos:相对起始位置的偏移(圈，梯形控制，|偏移|<=0.5)   hold:保持起始位置   stop:停止
+    mixed_cmds: ["motor5:vel:0.1"]
+    # mixed_cmds: ["motor1:vel:-0.05","motor2:vel:-0.05", "motor3:vel:0.05", "motor4:vel:-0.05","motor5:pos:-0.2", "motor6:hold"]
+
+    # latency 模式（实时性测试，按 rate_hz 循环收发）
+    latency_cycles: 5000      # 周期数，写整数
+    latency_cmd: "mit"       # read: 只读状态，电机不动 / hold: 普通模式保持起始位置 / many: 一拖多模式保持起始位置 / mit: 一拖多运控保持起始位置
+    latency_max_tqe: 1.0      # many 模式的最大力矩（Nm），范围 (0, 5]
+    # latency_csv: "/tmp/lat.csv"   # 导出每周期数据，不写 = 不导出

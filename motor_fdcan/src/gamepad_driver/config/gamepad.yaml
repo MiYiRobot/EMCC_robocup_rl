@@ -1,0 +1,8 @@
+gamepad_driver:
+  ros__parameters:
+    device: ""              # 空 = 自动找第一个手柄；固定设备可写 /dev/input/by-id/usb-Sony_Interactive_Entertainment_Wireless_Controller-event-joystick
+    layout: auto            # auto 按内核驱动自动选；standard（hid-playstation / hid-sony）；generic（hid-generic，Jetson）
+    frame_id: gamepad
+    publish_rate: 50.0      # 没有输入变化时也按这个频率重发（Hz），输入变化时立即发布
+    print_period: 0.2       # 打印摇杆读数的最小间隔（秒），只在读数变化时打印
+    print_raw: false        # true 时打印每一个原始事件（核对映射用）

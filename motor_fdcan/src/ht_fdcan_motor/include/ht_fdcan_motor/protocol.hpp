@@ -56,7 +56,7 @@ constexpr uint8_t kCurrentDq = 9;   // DQ 电流模式
 constexpr uint8_t kPosition = 10;   // 位置模式（位置/速度/力矩/梯形等都在这个模式下实现）
 constexpr uint8_t kTimeout = 11;    // 超时模式
 constexpr uint8_t kBrake = 15;      // 刹车：三相短接
-constexpr uint8_t kMit = 21;        // 真运控模式（MIT，固件 v4.6.0 起支持）
+constexpr uint8_t kMit = 21;        // 真运控模式（MIT）；FDCAN 下实测 4.5.3 固件也支持
 }  // namespace mode
 
 /// 模式名称（中文），用于打印。

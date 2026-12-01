@@ -44,7 +44,7 @@ class MotorMany {
   void pos_vel_max_tqe(uint8_t id, double pos, double vel, double max_torque);
   /// 位置、速度、加速度模式（梯形控制）：目标位置（圈）、最大速度（圈/s）、加速度（圈/s²）。
   void pos_vel_acc(uint8_t id, double pos, double vel, double acc);
-  /// 运控模式（MIT，推荐的 _2 版本）：位置（圈）、速度（圈/s）、前馈力矩（Nm）、kp、kd。需要固件 >= 4.6.0。
+  /// 运控模式（MIT，推荐的 _2 版本）：位置（圈）、速度（圈/s）、前馈力矩（Nm）、kp、kd。
   void pos_vel_tqe_kp_kd_2(uint8_t id, double pos, double vel, double torque, double kp, double kd);
 
   /**
@@ -53,12 +53,22 @@ class MotorMany {
    */
   std::map<uint8_t, MotorState> send();
 
+  /**
+   * @brief send() 的前半段：只发出，不等回复。多块板并行时先对每块板的 MotorMany 调 send_begin()，
+   *        再逐个调 send_finish()，总耗时约等于最慢的一块板。
+   * @return 写入串口成功返回 true
+   */
+  bool send_begin();
+  /// send() 的后半段：收集回复（同时更新各 HtMotor::state()）。
+  std::map<uint8_t, MotorState> send_finish();
+
   /// 组好的 CAN 帧（调试用，不发送）。
   std::vector<CanFrame> frames() const;
 
  private:
   void select_mode(uint8_t many_mode);
   void put(uint8_t id, const std::vector<int16_t>& values);
+  HtMotor* find(uint8_t id) const;  // 按 ID 找参与一拖多的电机（用于软件限值）
   double k(uint8_t id) const;
   size_t slot_words() const;  // 每个电机占用的 int16 个数
 

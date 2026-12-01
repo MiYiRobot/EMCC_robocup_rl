@@ -1,0 +1,37 @@
+IMU单终端运行与验收（2026-11-30整合版）
+
+一、在本机运行
+先停止旧imu_real.py、imu_attitude_candidate.py或imu_combined.py，避免多个程序读取同一串口。
+
+source /opt/ros/humble/setup.bash
+/usr/bin/python3 /home/old6/robocup/motor_control/motor_fdcan/src/scripts/imu_test/imu_combined.py 
+
+保持终端运行。每半秒显示read_state；正常为imu_valid=true、orientation_valid=true、faults=[]、orientation_faults=[]。启动瞬间尚未接收数据时false是正常过渡，持续false需排查。
+Ctrl+C会关闭接口、驱动和串口。不要同时启动独立imu_real.py。
+
+二、发到其他电脑
+适用环境：Ubuntu22.04、已安装ROS2 Humble；串口依赖python3-serial。
+把本包00_单终端运行_从这里开始整个文件夹复制到目标电脑，三个py文件必须同目录。
+进入该文件夹打开终端：
+source /opt/ros/humble/setup.bash
+ls /dev/ttyUSB*
+/usr/bin/python3 ./imu_combined.py --ros-args -p port:=/dev/ttyUSB0 -p baud:=115200
+如果设备编号不同，修改port。若提示Permission denied，由电脑管理者配置dialout串口权限并重新登录；不要以sudo运行整个节点。
+本机/home/axin路径只适用于原电脑；上面的./命令适用于解压后的运行目录。
+
+三、录制真实日志（需要时另开终端）
+source /opt/ros/humble/setup.bash
+ros2 bag record -o "imu_orientation_static_$(date +%Y%m%d_%H%M%S)" /imu/data_raw /imu/status
+吊挂、电机失能、尽量静止约60秒，录制终端Ctrl+C后等Recording stopped。当前整合启动方式尚无新增真实录包，已有真实69.654秒记录来自分开运行的同一驱动/接口版本。
+
+四、代码职责
+imu_combined.py：一个进程启动驱动和接口；主线程执行驱动，接口后台接收，不含电机控制。
+imu_real.py：串口解码及ROS2发布。robot_interface.py：订阅、缓存、read_state与过期判断。
+01/03保留各任务对应代码；00是可直接运行的配套快照，避免使用者自行拼装。
+分开启动旧方式仍可用于排查，但与合并启动二选一。把文件放进工程不会自动接入整机，详见06/整机代码接入说明.txt。
+
+五、字段和证据边界
+六轴imu_valid与orientation_valid独立，姿态必需时两者都要检查。orientation_accuracy_verified=false保留，非故障。
+四元数xyzw，噪声协方差未知；姿态缺失/过期时orientation_covariance[0]=-1。
+主控ROS接收时间与订阅端单调时间不能直接相减，均非设备采样时刻，数据源不保证同步。
+当前测量主体为上半身，不是骨盆。完整整机联调、E08、持续运行、保护、姿态精度验收仍待完成。

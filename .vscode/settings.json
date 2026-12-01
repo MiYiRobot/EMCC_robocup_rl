@@ -34,5 +34,6 @@
     },
     "python.terminal.useEnvFile": true,
     "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python-envs.defaultPackageManager": "ms-python.python:conda"
+    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "cmake.sourceDirectory": "/home/old6/robocup/tron2/tron2_rl_lab/motor_fdcan/src/ht_fdcan_motor"
 }

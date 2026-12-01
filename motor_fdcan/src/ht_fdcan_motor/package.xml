@@ -9,7 +9,9 @@
 
   <buildtool_depend>ament_cmake</buildtool_depend>
   <depend>rclcpp</depend>
+  <depend>gamepad_driver</depend>
   <exec_depend>launch_ros</exec_depend>
+  <exec_depend>hiwonder_imu</exec_depend>
 
   <export>
     <build_type>ament_cmake</build_type>

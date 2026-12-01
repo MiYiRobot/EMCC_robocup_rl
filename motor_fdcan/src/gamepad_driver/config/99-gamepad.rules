@@ -1,0 +1,4 @@
+# 让普通用户能读手柄（不用加 input 组，也不用 sudo）。安装：
+#   sudo cp 99-gamepad.rules /etc/udev/rules.d/ && sudo udevadm control --reload && sudo udevadm trigger
+# 按 udev 识别出的「手柄」属性匹配，USB 和蓝牙都适用；手柄附带的陀螺仪、触摸板不受影响。
+KERNEL=="event*", SUBSYSTEM=="input", ENV{ID_INPUT_JOYSTICK}=="1", MODE="0664"

@@ -25,6 +25,18 @@ struct CanFrame {
   bool brs = true;            // 比特率切换（数据段用高速率）
 };
 
+/**
+ * @brief 列出所有已插入的调试器（/dev/serial/by-id/ 下名字含 fdcanusb 的设备），按路径排序。
+ * @note by-id 路径里带调试器序列号，插拔或换 USB 口后不会变，适合写进参数文件。
+ */
+std::vector<std::string> list_fdcanusb_devices();
+
+/// 把串口路径解析为真实设备（例如 by-id 链接 -> /dev/ttyACM0），用于判断两个路径是否是同一个设备。
+std::string canonical_device(const std::string& device);
+
+/// 规范化参数里写的串口名："ttyACM0" -> "/dev/ttyACM0"，已是完整路径的保持不变。
+std::string normalize_device(const std::string& device);
+
 /// fdcanusb 串口端口。线程安全：所有公开函数内部加锁。
 class FdcanusbPort {
  public:
@@ -74,6 +86,21 @@ class FdcanusbPort {
    */
   std::vector<CanFrame> transact(const std::vector<CanFrame>& frames, const std::vector<uint8_t>& expected,
                                  std::chrono::microseconds timeout);
+
+  /**
+   * @brief transact 的前半段：丢弃残留数据，连续发出多帧，不等回复。
+   * @return 全部写入成功返回 true
+   * @note 多块板并行收发用：先对每块板调 begin()，再逐块调 finish()。等第一块板回复时，
+   *       其他板的回复已经在内核缓冲区里，所以总耗时约等于最慢的一块，而不是各块相加。
+   *       begin() 和 finish() 必须成对、在同一个线程里调用，中间不要用这个端口做别的收发。
+   */
+  bool begin(const std::vector<CanFrame>& frames);
+
+  /**
+   * @brief transact 的后半段：收集回复，收齐 expected 或超时后返回。
+   * @param timeout 从调用 finish() 开始计算的最长等待时间
+   */
+  std::vector<CanFrame> finish(const std::vector<uint8_t>& expected, std::chrono::microseconds timeout);
 
  private:
   bool send_locked(const CanFrame& frame);

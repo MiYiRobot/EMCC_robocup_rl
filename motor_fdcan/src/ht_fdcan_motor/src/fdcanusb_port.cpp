@@ -20,8 +20,13 @@ namespace {
 
 using Clock = std::chrono::steady_clock;
 
-// 在 /dev/serial/by-id/ 下找名字含 fdcanusb 的设备，找不到返回 /dev/ttyACM0。
-std::string find_fdcanusb() {
+bool is_hex(const std::string& s) {
+  return !s.empty() && std::all_of(s.begin(), s.end(), [](unsigned char c) { return std::isxdigit(c); });
+}
+
+}  // namespace
+
+std::vector<std::string> list_fdcanusb_devices() {
   namespace fs = std::filesystem;
   const fs::path dir("/dev/serial/by-id");
   std::vector<std::string> found;
@@ -33,14 +38,19 @@ std::string find_fdcanusb() {
     }
   }
   std::sort(found.begin(), found.end());
-  return found.empty() ? "/dev/ttyACM0" : found.front();
+  return found;
 }
 
-bool is_hex(const std::string& s) {
-  return !s.empty() && std::all_of(s.begin(), s.end(), [](unsigned char c) { return std::isxdigit(c); });
+std::string normalize_device(const std::string& device) {
+  if (device.empty() || device.find('/') != std::string::npos) return device;
+  return "/dev/" + device;
 }
 
-}  // namespace
+std::string canonical_device(const std::string& device) {
+  std::error_code ec;
+  const auto p = std::filesystem::canonical(device, ec);
+  return ec ? device : p.string();
+}
 
 FdcanusbPort::~FdcanusbPort() { close(); }
 
@@ -50,7 +60,12 @@ bool FdcanusbPort::open(const std::string& device) {
     ::close(fd_);
     fd_ = -1;
   }
-  device_ = device.empty() ? find_fdcanusb() : device;
+  if (device.empty()) {
+    const auto found = list_fdcanusb_devices();
+    device_ = found.empty() ? "/dev/ttyACM0" : found.front();
+  } else {
+    device_ = device;
+  }
   fd_ = ::open(device_.c_str(), O_RDWR | O_NOCTTY | O_NONBLOCK);
   if (fd_ < 0) {
     last_error_ = "打开 " + device_ + " 失败: " + std::strerror(errno) +
@@ -92,13 +107,24 @@ std::optional<CanFrame> FdcanusbPort::receive(std::chrono::microseconds timeout)
 
 std::vector<CanFrame> FdcanusbPort::transact(const std::vector<CanFrame>& frames, const std::vector<uint8_t>& expected,
                                              std::chrono::microseconds timeout) {
+  if (!begin(frames)) return {};
+  return finish(expected, timeout);
+}
+
+bool FdcanusbPort::begin(const std::vector<CanFrame>& frames) {
+  std::lock_guard<std::mutex> lock(mutex_);
+  if (fd_ < 0) return false;
+  drain_locked();
+  for (const auto& f : frames) {
+    if (!send_locked(f)) return false;
+  }
+  return true;
+}
+
+std::vector<CanFrame> FdcanusbPort::finish(const std::vector<uint8_t>& expected, std::chrono::microseconds timeout) {
   std::lock_guard<std::mutex> lock(mutex_);
   std::vector<CanFrame> replies;
   if (fd_ < 0) return replies;
-  drain_locked();
-  for (const auto& f : frames) {
-    if (!send_locked(f)) return replies;
-  }
   std::multiset<uint8_t> waiting(expected.begin(), expected.end());
   const auto deadline = Clock::now() + timeout;
   while (!waiting.empty()) {
@@ -145,11 +171,16 @@ bool FdcanusbPort::send_locked(const CanFrame& frame) {
   line += "\n";
 
   size_t written = 0;
+  const auto deadline = Clock::now() + std::chrono::milliseconds(100);  // 串口写不出去时不要无限等待
   while (written < line.size()) {
     const ssize_t n = ::write(fd_, line.data() + written, line.size() - written);
     if (n > 0) {
       written += static_cast<size_t>(n);
     } else if (n < 0 && (errno == EAGAIN || errno == EINTR)) {
+      if (Clock::now() >= deadline) {
+        last_error_ = "写串口超时（设备不是调试器或调试器无响应）";
+        return false;
+      }
       pollfd p{fd_, POLLOUT, 0};
       ::poll(&p, 1, 10);
     } else {

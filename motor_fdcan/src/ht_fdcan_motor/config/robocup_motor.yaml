@@ -1,0 +1,183 @@
+  # RoboCup 机器人电机配置（13 个电机，两块 fdcanusb：board1 右腿 ID 1~6，board2 左腿 + 腰 ID 7~13）
+  #
+  # 电机 ID、型号、名字来自 13dof-STM32H730-model-test-Orin-params-yaml-2。
+  # 其余调试参数沿用 motors.yaml。
+  # 注意：ROS 2 的 yaml 不支持空值和空列表，不用的项请删掉或注释掉。
+  ht_fdcan_motor:
+    ros__parameters:
+      # ================= 全局设置 =================
+      CANboard_num: 2           # 两块 fdcanusb，必须与下面 board1、board2 的个数一致
+      data_type: "int32"
+      brs: true
+      timeout_us: 30000
+      default_type: "M6056_36"  # 没写 type 的电机用它（这份配置里每个电机都写了 type）
+      require_all_online: false
+      scan_max_id: 32
+
+      # ================= board1：右腿 ID 1~6 =================
+      board1:
+        # 用 by-id 路径（按调试器序列号），ttyACM 序号跟插入顺序有关，两块板可能互换。
+        # 换了调试器：ls -l /dev/serial/by-id/ 查新序列号；只插一块板调试时也可以改回 "/dev/ttyACM0"
+        device: "/dev/serial/by-id/usb-mjbots_fdcanusb_3B0B7142-if00"
+        motor_num: 6
+        motor:
+          motor1:
+            id: 1
+            type: "M6056_36"
+            name: "right_ankle_roll_joint"
+            pos_limit_enable: true  # 位置限值，单位 圈
+            pos_upper: 0.1
+            pos_lower: -0.1
+            tor_limit_enable: false  # 力矩限值，单位 Nm，要求 tor_lower <= 0 <= tor_upper
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor2:
+            id: 2
+            type: "M6056_36"
+            name: "right_ankle_pitch_joint"
+            pos_limit_enable: true
+            pos_upper: 0.1
+            pos_lower: -0.1
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor3:
+            id: 3
+            type: "M7256_35"
+            name: "right_knee_joint"
+            pos_limit_enable: true
+            pos_upper: 0.25
+            pos_lower: -0.25
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor4:
+            id: 4
+            type: "M6056_36"
+            name: "right_hip_yaw_joint"
+            pos_limit_enable: true
+            pos_upper: 0.25
+            pos_lower: -0.25
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor5:
+            id: 5
+            type: "M7256_35"
+            name: "right_hip_roll_joint"
+            pos_limit_enable: true
+            pos_upper: 0.1
+            pos_lower: -0.25
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor6:
+            id: 6
+            type: "M7256_35"
+            name: "right_hip_pitch_joint"
+            pos_limit_enable: true
+            pos_upper: 0.2
+            pos_lower: -0.2
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+
+      # ================= board2：左腿 ID 7~12 + 腰 ID 13 =================
+      board2:
+        device: "/dev/serial/by-id/usb-mjbots_fdcanusb_2333DE21-if00"
+        motor_num: 7
+        motor:   # motor<k> 是板内编号，每块板都从 motor1 开始；id 是电机实际 ID，不变
+          motor1:
+            id: 7
+            type: "M6056_36"
+            name: "left_ankle_roll_joint"
+            pos_limit_enable: true
+            pos_upper: 0.1
+            pos_lower: -0.1
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor2:
+            id: 8
+            type: "M6056_36"
+            name: "left_ankle_pitch_joint"
+            pos_limit_enable: true
+            pos_upper: 0.1
+            pos_lower: -0.1
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor3:
+            id: 9
+            type: "M7256_35"
+            name: "left_knee_joint"
+            pos_limit_enable: true
+            pos_upper: 0.25
+            pos_lower: -0.25
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor4:
+            id: 10
+            type: "M6056_36"
+            name: "left_hip_yaw_joint"
+            pos_limit_enable: true
+            pos_upper: 0.25
+            pos_lower: -0.25
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor5:
+            id: 11
+            type: "M7256_35"
+            name: "left_hip_roll_joint"
+            pos_limit_enable: true
+            pos_upper: 0.25
+            pos_lower: -0.1
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor6:
+            id: 12
+            type: "M7256_35"
+            name: "left_hip_pitch_joint"
+            pos_limit_enable: true
+            pos_upper: 0.25
+            pos_lower: -0.25
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+          motor7:
+            id: 13
+            type: "M7256_35"
+            name: "waist_yaw_joint"
+            pos_limit_enable: true
+            pos_upper: 0.5
+            pos_lower: -0.5
+            tor_limit_enable: false
+            tor_upper: 5.0
+            tor_lower: -3.0
+
+      # ================= 测试节点 motor_test_node =================
+      test_mode: "status"       # status / vel / mit / mixed / latency / stop
+      test_motors: ["waist_yaw_joint"]   # 不写 = 所有在线电机
+      # test_motors: ["right_knee_joint", "left_knee_joint","right_ankle_roll_joint","right_ankle_pitch_joint","right_hip_yaw_joint","right_hip_roll_joint","right_hip_pitch_joint","left_ankle_roll_joint","left_ankle_pitch_joint","left_hip_yaw_joint","left_hip_roll_joint","left_hip_pitch_joint"]   # 不写 = 所有在线电机
+      speed: -0.05
+      duration: 2.0
+      max_speed: 0.2
+      rate_hz: 400.0
+      print_period: 0.5
+
+      mit_kp: 50.0
+      mit_kd: 10.0
+      mit_tqe: 0.2
+      mit_send: "many"         # many: 一拖多，每块板一帧，频率高 / single: 每台电机单独一帧
+
+      # mixed 模式："电机名:指令[:数值]"，指令 vel / pos / hold / stop
+      # mixed_cmds: ["right_hip_pitch_joint:vel:0.05", "left_hip_pitch_joint:hold"]
+
+      # latency 模式（实时性测试，按 rate_hz 循环收发）
+      latency_cycles: 1000      # 周期数，写整数
+      latency_cmd: "mit"       # read: 只读状态，电机不动 / hold: 普通模式保持起始位置 / many: 一拖多模式保持起始位置 / mit: 一拖多运控保持起始位置
+      latency_max_tqe: 1.0      # many 模式的最大力矩（Nm），范围 (0, 5]
+      # latency_csv: "/tmp/lat.csv"   # 导出每周期数据，不写 = 不导出
